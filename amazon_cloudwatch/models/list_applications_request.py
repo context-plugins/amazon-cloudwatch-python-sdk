@@ -1,0 +1,24 @@
+from __future__ import annotations
+
+from pydantic import Field
+from typing_extensions import NotRequired, TypedDict
+
+from ..core import UNSET, Optional, SdkBaseModel
+
+
+class ListApplicationsRequest(SdkBaseModel):
+    max_results: Optional[int] = Field(default=UNSET, alias="MaxResults")
+    """The maximum number of results to return in a single call. To retrieve the remaining results, make another call
+    with the returned NextToken value."""
+
+    next_token: Optional[str] = Field(default=UNSET, alias="NextToken")
+    """The token to request the next page of results."""
+
+    account_id: Optional[str] = Field(default=UNSET, alias="AccountId")
+    """The Amazon Web Services account ID for the resource group owner."""
+
+
+class ListApplicationsRequestDict(TypedDict):
+    max_results: NotRequired[int]
+    next_token: NotRequired[str]
+    account_id: NotRequired[str]

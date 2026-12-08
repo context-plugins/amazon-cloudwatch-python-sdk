@@ -1,0 +1,32 @@
+from __future__ import annotations
+
+from dataclasses import dataclass
+from typing import Final, TypeAlias
+
+from ..core import ErrorMapper, RawError, decode_json
+from ..models.application_signals_access_denied_exception import ApplicationSignalsAccessDeniedException
+from ..models.application_signals_throttling_exception import ApplicationSignalsThrottlingException
+from ..models.validation_exception import ValidationException
+
+PutGroupingConfigurationErrorBody: TypeAlias = (
+    ValidationException | ApplicationSignalsAccessDeniedException | ApplicationSignalsThrottlingException | RawError
+)
+
+
+@dataclass(frozen=True, slots=True)
+class _PutGroupingConfigurationError:
+    def map(self, status_code: int, content: bytes) -> PutGroupingConfigurationErrorBody:
+        match status_code:
+            case 400:
+                return decode_json[ValidationException](content)
+            case 403:
+                return decode_json[ApplicationSignalsAccessDeniedException](content)
+            case 429:
+                return decode_json[ApplicationSignalsThrottlingException](content)
+            case _:
+                return RawError(status_code, content)
+
+
+put_grouping_configuration_error_mapper: Final[
+    ErrorMapper[PutGroupingConfigurationErrorBody]
+] = _PutGroupingConfigurationError()

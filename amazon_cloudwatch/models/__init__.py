@@ -1,0 +1,3165 @@
+from . import enums
+from .access_denied_exception import AccessDeniedException, AccessDeniedExceptionDict
+from .access_denied_exception_error import AccessDeniedExceptionError, AccessDeniedExceptionErrorDict
+from .account_policy import AccountPolicy, AccountPolicyDict
+from .action_configuration import ActionConfiguration, ActionConfigurationDict
+from .add_key_entry import AddKeyEntry, AddKeyEntryDict
+from .add_keys import AddKeys, AddKeysDict
+from .add_replica_location_input import AddReplicaLocationInput, AddReplicaLocationInputDict
+from .add_workload_request import AddWorkloadRequest, AddWorkloadRequestDict
+from .add_workload_response import AddWorkloadResponse, AddWorkloadResponseDict
+from .aggregate_log_group_summary import AggregateLogGroupSummary, AggregateLogGroupSummaryDict
+from .alarm_contributor import AlarmContributor, AlarmContributorDict
+from .alarm_history_item import AlarmHistoryItem, AlarmHistoryItemDict
+from .alarm_mute_rule_summary import AlarmMuteRuleSummary, AlarmMuteRuleSummaryDict
+from .alarm_prom_ql_criteria import AlarmPromQlCriteria, AlarmPromQlCriteriaDict
+from .alarm_tags_propagation import AlarmTagsPropagation, AlarmTagsPropagationDict
+from .anomaly import Anomaly, AnomalyDict
+from .anomaly_detector import AnomalyDetector, AnomalyDetectorDict
+from .anomaly_detector_configuration import AnomalyDetectorConfiguration, AnomalyDetectorConfigurationDict
+from .app_monitor import AppMonitor, AppMonitorDict
+from .app_monitor_configuration import AppMonitorConfiguration, AppMonitorConfigurationDict
+from .app_monitor_details import AppMonitorDetails, AppMonitorDetailsDict
+from .app_monitor_summary import AppMonitorSummary, AppMonitorSummaryDict
+from .application_component import ApplicationComponent, ApplicationComponentDict
+from .application_info import ApplicationInfo, ApplicationInfoDict
+from .application_signals_access_denied_exception import (
+    ApplicationSignalsAccessDeniedException,
+    ApplicationSignalsAccessDeniedExceptionDict,
+)
+from .application_signals_access_denied_exception_error import (
+    ApplicationSignalsAccessDeniedExceptionError,
+    ApplicationSignalsAccessDeniedExceptionErrorDict,
+)
+from .application_signals_conflict_exception import (
+    ApplicationSignalsConflictException,
+    ApplicationSignalsConflictExceptionDict,
+)
+from .application_signals_conflict_exception_error import (
+    ApplicationSignalsConflictExceptionError,
+    ApplicationSignalsConflictExceptionErrorDict,
+)
+from .application_signals_list_tags_for_resource_response import (
+    ApplicationSignalsListTagsForResourceResponse,
+    ApplicationSignalsListTagsForResourceResponseDict,
+)
+from .application_signals_metric import ApplicationSignalsMetric, ApplicationSignalsMetricDict
+from .application_signals_metric_data_query import (
+    ApplicationSignalsMetricDataQuery,
+    ApplicationSignalsMetricDataQueryDict,
+)
+from .application_signals_metric_stat import ApplicationSignalsMetricStat, ApplicationSignalsMetricStatDict
+from .application_signals_resource_not_found_exception import (
+    ApplicationSignalsResourceNotFoundException,
+    ApplicationSignalsResourceNotFoundExceptionDict,
+)
+from .application_signals_resource_not_found_exception_error import (
+    ApplicationSignalsResourceNotFoundExceptionError,
+    ApplicationSignalsResourceNotFoundExceptionErrorDict,
+)
+from .application_signals_service_quota_exceeded_exception import (
+    ApplicationSignalsServiceQuotaExceededException,
+    ApplicationSignalsServiceQuotaExceededExceptionDict,
+)
+from .application_signals_service_quota_exceeded_exception_error import (
+    ApplicationSignalsServiceQuotaExceededExceptionError,
+    ApplicationSignalsServiceQuotaExceededExceptionErrorDict,
+)
+from .application_signals_throttling_exception import (
+    ApplicationSignalsThrottlingException,
+    ApplicationSignalsThrottlingExceptionDict,
+)
+from .application_signals_throttling_exception_error import (
+    ApplicationSignalsThrottlingExceptionError,
+    ApplicationSignalsThrottlingExceptionErrorDict,
+)
+from .applicationinsights_access_denied_exception import (
+    ApplicationinsightsAccessDeniedException,
+    ApplicationinsightsAccessDeniedExceptionDict,
+)
+from .applicationinsights_access_denied_exception_error import (
+    ApplicationinsightsAccessDeniedExceptionError,
+    ApplicationinsightsAccessDeniedExceptionErrorDict,
+)
+from .applicationinsights_internal_server_exception import (
+    ApplicationinsightsInternalServerException,
+    ApplicationinsightsInternalServerExceptionDict,
+)
+from .applicationinsights_internal_server_exception_error import (
+    ApplicationinsightsInternalServerExceptionError,
+    ApplicationinsightsInternalServerExceptionErrorDict,
+)
+from .applicationinsights_resource_not_found_exception import (
+    ApplicationinsightsResourceNotFoundException,
+    ApplicationinsightsResourceNotFoundExceptionDict,
+)
+from .applicationinsights_resource_not_found_exception_error import (
+    ApplicationinsightsResourceNotFoundExceptionError,
+    ApplicationinsightsResourceNotFoundExceptionErrorDict,
+)
+from .applicationinsights_tag import ApplicationinsightsTag, ApplicationinsightsTagDict
+from .applicationinsights_validation_exception import (
+    ApplicationinsightsValidationException,
+    ApplicationinsightsValidationExceptionDict,
+)
+from .applicationinsights_validation_exception_error import (
+    ApplicationinsightsValidationExceptionError,
+    ApplicationinsightsValidationExceptionErrorDict,
+)
+from .appmonitor_data_request import AppmonitorDataRequest, AppmonitorDataRequestDict
+from .appmonitor_policy_request import AppmonitorPolicyRequest, AppmonitorPolicyRequestDict
+from .appmonitor_request import AppmonitorRequest, AppmonitorRequestDict
+from .appmonitor_request_update_app_monitor import (
+    AppmonitorRequestUpdateAppMonitor,
+    AppmonitorRequestUpdateAppMonitorDict,
+)
+from .appmonitors_request import AppmonitorsRequest, AppmonitorsRequestDict
+from .artifact_config_input import ArtifactConfigInput, ArtifactConfigInputDict
+from .artifact_config_output import ArtifactConfigOutput, ArtifactConfigOutputDict
+from .associate_dataset_kms_key_input import AssociateDatasetKmsKeyInput, AssociateDatasetKmsKeyInputDict
+from .associate_kms_key_request import AssociateKmsKeyRequest, AssociateKmsKeyRequestDict
+from .associate_source_to_s3_table_integration_request import (
+    AssociateSourceToS3TableIntegrationRequest,
+    AssociateSourceToS3TableIntegrationRequestDict,
+)
+from .associate_source_to_s3_table_integration_response import (
+    AssociateSourceToS3TableIntegrationResponse,
+    AssociateSourceToS3TableIntegrationResponseDict,
+)
+from .attribute_filter import AttributeFilter, AttributeFilterDict
+from .audit_finding import AuditFinding, AuditFindingDict
+from .audit_findings_request import AuditFindingsRequest, AuditFindingsRequestDict
+from .audit_target import AuditTarget, AuditTargetDict
+from .audit_target_entity import AuditTargetEntity, AuditTargetEntityDict
+from .auditor_result import AuditorResult, AuditorResultDict
+from .availability_measurement import AvailabilityMeasurement, AvailabilityMeasurementDict
+from .bad_request_exception import BadRequestException, BadRequestExceptionDict
+from .bad_request_exception_error import BadRequestExceptionError, BadRequestExceptionErrorDict
+from .base_screenshot import BaseScreenshot, BaseScreenshotDict
+from .batch_create_rum_metric_definitions_error import (
+    BatchCreateRumMetricDefinitionsError,
+    BatchCreateRumMetricDefinitionsErrorDict,
+)
+from .batch_create_rum_metric_definitions_response import (
+    BatchCreateRumMetricDefinitionsResponse,
+    BatchCreateRumMetricDefinitionsResponseDict,
+)
+from .batch_delete_by_resource_arns import BatchDeleteByResourceArns, BatchDeleteByResourceArnsDict
+from .batch_delete_deletion_target import BatchDeleteDeletionTarget, BatchDeleteDeletionTargetDict
+from .batch_delete_error import BatchDeleteError, BatchDeleteErrorDict
+from .batch_delete_instrumentation_configurations_request import (
+    BatchDeleteInstrumentationConfigurationsRequest,
+    BatchDeleteInstrumentationConfigurationsRequestDict,
+)
+from .batch_delete_instrumentation_configurations_response import (
+    BatchDeleteInstrumentationConfigurationsResponse,
+    BatchDeleteInstrumentationConfigurationsResponseDict,
+)
+from .batch_delete_rum_metric_definitions_error import (
+    BatchDeleteRumMetricDefinitionsError,
+    BatchDeleteRumMetricDefinitionsErrorDict,
+)
+from .batch_delete_rum_metric_definitions_response import (
+    BatchDeleteRumMetricDefinitionsResponse,
+    BatchDeleteRumMetricDefinitionsResponseDict,
+)
+from .batch_delete_scope import BatchDeleteScope, BatchDeleteScopeDict
+from .batch_delete_successful_deletion import BatchDeleteSuccessfulDeletion, BatchDeleteSuccessfulDeletionDict
+from .batch_get_rum_metric_definitions_response import (
+    BatchGetRumMetricDefinitionsResponse,
+    BatchGetRumMetricDefinitionsResponseDict,
+)
+from .batch_get_service_level_objective_budget_report_output import (
+    BatchGetServiceLevelObjectiveBudgetReportOutput,
+    BatchGetServiceLevelObjectiveBudgetReportOutputDict,
+)
+from .batch_update_exclusion_windows_error import BatchUpdateExclusionWindowsError, BatchUpdateExclusionWindowsErrorDict
+from .batch_update_exclusion_windows_output import (
+    BatchUpdateExclusionWindowsOutput,
+    BatchUpdateExclusionWindowsOutputDict,
+)
+from .browser_config import BrowserConfig, BrowserConfigDict
+from .budget_report_request import BudgetReportRequest, BudgetReportRequestDict
+from .burn_rate_configuration import BurnRateConfiguration, BurnRateConfigurationDict
+from .calendar_interval import CalendarInterval, CalendarIntervalDict
+from .canaries_last_run_request import CanariesLastRunRequest, CanariesLastRunRequestDict
+from .canaries_request import CanariesRequest, CanariesRequestDict
+from .canary import Canary, CanaryDict
+from .canary_code_input import CanaryCodeInput, CanaryCodeInputDict
+from .canary_code_output import CanaryCodeOutput, CanaryCodeOutputDict
+from .canary_dry_run_config_output import CanaryDryRunConfigOutput, CanaryDryRunConfigOutputDict
+from .canary_dry_run_start_request import CanaryDryRunStartRequest, CanaryDryRunStartRequestDict
+from .canary_entity import CanaryEntity, CanaryEntityDict
+from .canary_last_run import CanaryLastRun, CanaryLastRunDict
+from .canary_request import CanaryRequest, CanaryRequestDict
+from .canary_request_update_canary import CanaryRequestUpdateCanary, CanaryRequestUpdateCanaryDict
+from .canary_run import CanaryRun, CanaryRunDict
+from .canary_run_config_input import CanaryRunConfigInput, CanaryRunConfigInputDict
+from .canary_run_config_output import CanaryRunConfigOutput, CanaryRunConfigOutputDict
+from .canary_run_status import CanaryRunStatus, CanaryRunStatusDict
+from .canary_run_timeline import CanaryRunTimeline, CanaryRunTimelineDict
+from .canary_runs_request import CanaryRunsRequest, CanaryRunsRequestDict
+from .canary_schedule_input import CanaryScheduleInput, CanaryScheduleInputDict
+from .canary_schedule_output import CanaryScheduleOutput, CanaryScheduleOutputDict
+from .canary_status import CanaryStatus, CanaryStatusDict
+from .canary_status_amazon_cloud_watch_operations_api import (
+    CanaryStatusAmazonCloudWatchOperationsApi,
+    CanaryStatusAmazonCloudWatchOperationsApiDict,
+)
+from .canary_timeline import CanaryTimeline, CanaryTimelineDict
+from .cancel_export_task_request import CancelExportTaskRequest, CancelExportTaskRequestDict
+from .cancel_import_task_request import CancelImportTaskRequest, CancelImportTaskRequestDict
+from .cancel_import_task_response import CancelImportTaskResponse, CancelImportTaskResponseDict
+from .capture_configuration import CaptureConfiguration, CaptureConfigurationDict
+from .capture_limits_config import CaptureLimitsConfig, CaptureLimitsConfigDict
+from .change_event import ChangeEvent, ChangeEventDict
+from .client_location import ClientLocation, ClientLocationDict
+from .code_capture_configuration import CodeCaptureConfiguration, CodeCaptureConfigurationDict
+from .code_location import CodeLocation, CodeLocationDict
+from .composite_alarm import CompositeAlarm, CompositeAlarmDict
+from .composite_sli_component import CompositeSliComponent, CompositeSliComponentDict
+from .composite_sli_config import CompositeSliConfig, CompositeSliConfigDict
+from .concurrent_modification_exception import ConcurrentModificationException, ConcurrentModificationExceptionDict
+from .concurrent_modification_exception_error import (
+    ConcurrentModificationExceptionError,
+    ConcurrentModificationExceptionErrorDict,
+)
+from .configuration_event import ConfigurationEvent, ConfigurationEventDict
+from .configuration_template import ConfigurationTemplate, ConfigurationTemplateDict
+from .configuration_template_delivery_config_values import (
+    ConfigurationTemplateDeliveryConfigValues,
+    ConfigurationTemplateDeliveryConfigValuesDict,
+)
+from .conflict_exception import ConflictException, ConflictExceptionDict
+from .conflict_exception_error import ConflictExceptionError, ConflictExceptionErrorDict
+from .copy_value import CopyValue, CopyValueDict
+from .copy_value_entry import CopyValueEntry, CopyValueEntryDict
+from .create_app_monitor_response import CreateAppMonitorResponse, CreateAppMonitorResponseDict
+from .create_application_request import CreateApplicationRequest, CreateApplicationRequestDict
+from .create_application_response import CreateApplicationResponse, CreateApplicationResponseDict
+from .create_canary_response import CreateCanaryResponse, CreateCanaryResponseDict
+from .create_component_request import CreateComponentRequest, CreateComponentRequestDict
+from .create_delivery_request import CreateDeliveryRequest, CreateDeliveryRequestDict
+from .create_delivery_response import CreateDeliveryResponse, CreateDeliveryResponseDict
+from .create_export_task_request import CreateExportTaskRequest, CreateExportTaskRequestDict
+from .create_export_task_response import CreateExportTaskResponse, CreateExportTaskResponseDict
+from .create_group_response import CreateGroupResponse, CreateGroupResponseDict
+from .create_import_task_request import CreateImportTaskRequest, CreateImportTaskRequestDict
+from .create_import_task_response import CreateImportTaskResponse, CreateImportTaskResponseDict
+from .create_instrumentation_configuration_request import (
+    CreateInstrumentationConfigurationRequest,
+    CreateInstrumentationConfigurationRequestDict,
+)
+from .create_instrumentation_configuration_response import (
+    CreateInstrumentationConfigurationResponse,
+    CreateInstrumentationConfigurationResponseDict,
+)
+from .create_link_output import CreateLinkOutput, CreateLinkOutputDict
+from .create_link_request import CreateLinkRequest, CreateLinkRequestDict
+from .create_log_anomaly_detector_request import CreateLogAnomalyDetectorRequest, CreateLogAnomalyDetectorRequestDict
+from .create_log_anomaly_detector_response import CreateLogAnomalyDetectorResponse, CreateLogAnomalyDetectorResponseDict
+from .create_log_group_request import CreateLogGroupRequest, CreateLogGroupRequestDict
+from .create_log_pattern_request import CreateLogPatternRequest, CreateLogPatternRequestDict
+from .create_log_pattern_response import CreateLogPatternResponse, CreateLogPatternResponseDict
+from .create_log_stream_request import CreateLogStreamRequest, CreateLogStreamRequestDict
+from .create_lookup_table_request import CreateLookupTableRequest, CreateLookupTableRequestDict
+from .create_lookup_table_response import CreateLookupTableResponse, CreateLookupTableResponseDict
+from .create_monitor_output import CreateMonitorOutput, CreateMonitorOutputDict
+from .create_resource_metrics_configuration_input import (
+    CreateResourceMetricsConfigurationInput,
+    CreateResourceMetricsConfigurationInputDict,
+)
+from .create_resource_metrics_configuration_output import (
+    CreateResourceMetricsConfigurationOutput,
+    CreateResourceMetricsConfigurationOutputDict,
+)
+from .create_scheduled_query_request import CreateScheduledQueryRequest, CreateScheduledQueryRequestDict
+from .create_scheduled_query_response import CreateScheduledQueryResponse, CreateScheduledQueryResponseDict
+from .create_service_level_objective_output import (
+    CreateServiceLevelObjectiveOutput,
+    CreateServiceLevelObjectiveOutputDict,
+)
+from .create_sink_output import CreateSinkOutput, CreateSinkOutputDict
+from .create_sink_request import CreateSinkRequest, CreateSinkRequestDict
+from .csv import Csv, CsvDict
+from .custom_events import CustomEvents, CustomEventsDict
+from .cw_log import CwLog, CwLogDict
+from .dashboard_entry import DashboardEntry, DashboardEntryDict
+from .dashboard_invalid_input_error import DashboardInvalidInputError, DashboardInvalidInputErrorDict
+from .dashboard_invalid_input_error_error import DashboardInvalidInputErrorError, DashboardInvalidInputErrorErrorDict
+from .dashboard_not_found_error import DashboardNotFoundError, DashboardNotFoundErrorDict
+from .dashboard_not_found_error_error import DashboardNotFoundErrorError, DashboardNotFoundErrorErrorDict
+from .dashboard_validation_message import DashboardValidationMessage, DashboardValidationMessageDict
+from .data_already_accepted_exception import DataAlreadyAcceptedException, DataAlreadyAcceptedExceptionDict
+from .data_already_accepted_exception_error import (
+    DataAlreadyAcceptedExceptionError,
+    DataAlreadyAcceptedExceptionErrorDict,
+)
+from .data_source import DataSource, DataSourceDict
+from .data_source_filter import DataSourceFilter, DataSourceFilterDict
+from .data_storage import DataStorage, DataStorageDict
+from .datapoint import Datapoint, DatapointDict
+from .date_time_converter_model import DateTimeConverterModel, DateTimeConverterModelDict
+from .delete_account_policy_request import DeleteAccountPolicyRequest, DeleteAccountPolicyRequestDict
+from .delete_account_policy_response import DeleteAccountPolicyResponse, DeleteAccountPolicyResponseDict
+from .delete_alarm_mute_rule_input import DeleteAlarmMuteRuleInput, DeleteAlarmMuteRuleInputDict
+from .delete_alarms_input import DeleteAlarmsInput, DeleteAlarmsInputDict
+from .delete_anomaly_detector_input import DeleteAnomalyDetectorInput, DeleteAnomalyDetectorInputDict
+from .delete_application_request import DeleteApplicationRequest, DeleteApplicationRequestDict
+from .delete_component_request import DeleteComponentRequest, DeleteComponentRequestDict
+from .delete_dashboards_input import DeleteDashboardsInput, DeleteDashboardsInputDict
+from .delete_data_protection_policy_request import (
+    DeleteDataProtectionPolicyRequest,
+    DeleteDataProtectionPolicyRequestDict,
+)
+from .delete_delivery_destination_policy_request import (
+    DeleteDeliveryDestinationPolicyRequest,
+    DeleteDeliveryDestinationPolicyRequestDict,
+)
+from .delete_delivery_destination_request import DeleteDeliveryDestinationRequest, DeleteDeliveryDestinationRequestDict
+from .delete_delivery_request import DeleteDeliveryRequest, DeleteDeliveryRequestDict
+from .delete_delivery_source_request import DeleteDeliverySourceRequest, DeleteDeliverySourceRequestDict
+from .delete_destination_request import DeleteDestinationRequest, DeleteDestinationRequestDict
+from .delete_index_policy_request import DeleteIndexPolicyRequest, DeleteIndexPolicyRequestDict
+from .delete_insight_rules_input import DeleteInsightRulesInput, DeleteInsightRulesInputDict
+from .delete_insight_rules_output import DeleteInsightRulesOutput, DeleteInsightRulesOutputDict
+from .delete_instrumentation_configuration_request import (
+    DeleteInstrumentationConfigurationRequest,
+    DeleteInstrumentationConfigurationRequestDict,
+)
+from .delete_instrumentation_configuration_response import (
+    DeleteInstrumentationConfigurationResponse,
+    DeleteInstrumentationConfigurationResponseDict,
+)
+from .delete_integration_request import DeleteIntegrationRequest, DeleteIntegrationRequestDict
+from .delete_keys import DeleteKeys, DeleteKeysDict
+from .delete_link_request import DeleteLinkRequest, DeleteLinkRequestDict
+from .delete_log_anomaly_detector_request import DeleteLogAnomalyDetectorRequest, DeleteLogAnomalyDetectorRequestDict
+from .delete_log_group_request import DeleteLogGroupRequest, DeleteLogGroupRequestDict
+from .delete_log_pattern_request import DeleteLogPatternRequest, DeleteLogPatternRequestDict
+from .delete_log_stream_request import DeleteLogStreamRequest, DeleteLogStreamRequestDict
+from .delete_lookup_table_request import DeleteLookupTableRequest, DeleteLookupTableRequestDict
+from .delete_metric_filter_request import DeleteMetricFilterRequest, DeleteMetricFilterRequestDict
+from .delete_metric_stream_input import DeleteMetricStreamInput, DeleteMetricStreamInputDict
+from .delete_query_definition_request import DeleteQueryDefinitionRequest, DeleteQueryDefinitionRequestDict
+from .delete_query_definition_response import DeleteQueryDefinitionResponse, DeleteQueryDefinitionResponseDict
+from .delete_resource_metrics_configuration_input import (
+    DeleteResourceMetricsConfigurationInput,
+    DeleteResourceMetricsConfigurationInputDict,
+)
+from .delete_resource_policy_request import DeleteResourcePolicyRequest, DeleteResourcePolicyRequestDict
+from .delete_resource_policy_response import DeleteResourcePolicyResponse, DeleteResourcePolicyResponseDict
+from .delete_retention_policy_request import DeleteRetentionPolicyRequest, DeleteRetentionPolicyRequestDict
+from .delete_scheduled_query_request import DeleteScheduledQueryRequest, DeleteScheduledQueryRequestDict
+from .delete_sink_request import DeleteSinkRequest, DeleteSinkRequestDict
+from .delete_subscription_filter_request import DeleteSubscriptionFilterRequest, DeleteSubscriptionFilterRequestDict
+from .delete_syslog_configuration_request import DeleteSyslogConfigurationRequest, DeleteSyslogConfigurationRequestDict
+from .delete_transformer_request import DeleteTransformerRequest, DeleteTransformerRequestDict
+from .delivery import Delivery, DeliveryDict
+from .delivery_destination import DeliveryDestination, DeliveryDestinationDict
+from .delivery_destination_configuration import DeliveryDestinationConfiguration, DeliveryDestinationConfigurationDict
+from .delivery_source import DeliverySource, DeliverySourceDict
+from .delivery_source_configuration_schema import (
+    DeliverySourceConfigurationSchema,
+    DeliverySourceConfigurationSchemaDict,
+)
+from .deobfuscation_configuration import DeobfuscationConfiguration, DeobfuscationConfigurationDict
+from .dependency import Dependency, DependencyDict
+from .dependency_amazon_cloud_watch_operations_api import (
+    DependencyAmazonCloudWatchOperationsApi,
+    DependencyAmazonCloudWatchOperationsApiDict,
+)
+from .dependency_config import DependencyConfig, DependencyConfigDict
+from .dependency_graph import DependencyGraph, DependencyGraphDict
+from .describe_account_policies_request import DescribeAccountPoliciesRequest, DescribeAccountPoliciesRequestDict
+from .describe_account_policies_response import DescribeAccountPoliciesResponse, DescribeAccountPoliciesResponseDict
+from .describe_alarm_contributors_input import DescribeAlarmContributorsInput, DescribeAlarmContributorsInputDict
+from .describe_alarm_contributors_output import DescribeAlarmContributorsOutput, DescribeAlarmContributorsOutputDict
+from .describe_alarm_history_input import DescribeAlarmHistoryInput, DescribeAlarmHistoryInputDict
+from .describe_alarm_history_output import DescribeAlarmHistoryOutput, DescribeAlarmHistoryOutputDict
+from .describe_alarms_for_metric_input import DescribeAlarmsForMetricInput, DescribeAlarmsForMetricInputDict
+from .describe_alarms_for_metric_output import DescribeAlarmsForMetricOutput, DescribeAlarmsForMetricOutputDict
+from .describe_alarms_input import DescribeAlarmsInput, DescribeAlarmsInputDict
+from .describe_alarms_output import DescribeAlarmsOutput, DescribeAlarmsOutputDict
+from .describe_anomaly_detectors_input import DescribeAnomalyDetectorsInput, DescribeAnomalyDetectorsInputDict
+from .describe_anomaly_detectors_output import DescribeAnomalyDetectorsOutput, DescribeAnomalyDetectorsOutputDict
+from .describe_application_request import DescribeApplicationRequest, DescribeApplicationRequestDict
+from .describe_application_response import DescribeApplicationResponse, DescribeApplicationResponseDict
+from .describe_canaries_last_run_response import DescribeCanariesLastRunResponse, DescribeCanariesLastRunResponseDict
+from .describe_canaries_response import DescribeCanariesResponse, DescribeCanariesResponseDict
+from .describe_component_configuration_recommendation_request import (
+    DescribeComponentConfigurationRecommendationRequest,
+    DescribeComponentConfigurationRecommendationRequestDict,
+)
+from .describe_component_configuration_recommendation_response import (
+    DescribeComponentConfigurationRecommendationResponse,
+    DescribeComponentConfigurationRecommendationResponseDict,
+)
+from .describe_component_configuration_request import (
+    DescribeComponentConfigurationRequest,
+    DescribeComponentConfigurationRequestDict,
+)
+from .describe_component_configuration_response import (
+    DescribeComponentConfigurationResponse,
+    DescribeComponentConfigurationResponseDict,
+)
+from .describe_component_request import DescribeComponentRequest, DescribeComponentRequestDict
+from .describe_component_response import DescribeComponentResponse, DescribeComponentResponseDict
+from .describe_configuration_templates_request import (
+    DescribeConfigurationTemplatesRequest,
+    DescribeConfigurationTemplatesRequestDict,
+)
+from .describe_configuration_templates_response import (
+    DescribeConfigurationTemplatesResponse,
+    DescribeConfigurationTemplatesResponseDict,
+)
+from .describe_deliveries_request import DescribeDeliveriesRequest, DescribeDeliveriesRequestDict
+from .describe_deliveries_response import DescribeDeliveriesResponse, DescribeDeliveriesResponseDict
+from .describe_delivery_destinations_request import (
+    DescribeDeliveryDestinationsRequest,
+    DescribeDeliveryDestinationsRequestDict,
+)
+from .describe_delivery_destinations_response import (
+    DescribeDeliveryDestinationsResponse,
+    DescribeDeliveryDestinationsResponseDict,
+)
+from .describe_delivery_sources_request import DescribeDeliverySourcesRequest, DescribeDeliverySourcesRequestDict
+from .describe_delivery_sources_response import DescribeDeliverySourcesResponse, DescribeDeliverySourcesResponseDict
+from .describe_destinations_request import DescribeDestinationsRequest, DescribeDestinationsRequestDict
+from .describe_destinations_response import DescribeDestinationsResponse, DescribeDestinationsResponseDict
+from .describe_export_tasks_request import DescribeExportTasksRequest, DescribeExportTasksRequestDict
+from .describe_export_tasks_response import DescribeExportTasksResponse, DescribeExportTasksResponseDict
+from .describe_field_indexes_request import DescribeFieldIndexesRequest, DescribeFieldIndexesRequestDict
+from .describe_field_indexes_response import DescribeFieldIndexesResponse, DescribeFieldIndexesResponseDict
+from .describe_import_task_batches_request import DescribeImportTaskBatchesRequest, DescribeImportTaskBatchesRequestDict
+from .describe_import_task_batches_response import (
+    DescribeImportTaskBatchesResponse,
+    DescribeImportTaskBatchesResponseDict,
+)
+from .describe_import_tasks_request import DescribeImportTasksRequest, DescribeImportTasksRequestDict
+from .describe_import_tasks_response import DescribeImportTasksResponse, DescribeImportTasksResponseDict
+from .describe_index_policies_request import DescribeIndexPoliciesRequest, DescribeIndexPoliciesRequestDict
+from .describe_index_policies_response import DescribeIndexPoliciesResponse, DescribeIndexPoliciesResponseDict
+from .describe_insight_rules_input import DescribeInsightRulesInput, DescribeInsightRulesInputDict
+from .describe_insight_rules_output import DescribeInsightRulesOutput, DescribeInsightRulesOutputDict
+from .describe_log_groups_request import DescribeLogGroupsRequest, DescribeLogGroupsRequestDict
+from .describe_log_groups_response import DescribeLogGroupsResponse, DescribeLogGroupsResponseDict
+from .describe_log_pattern_request import DescribeLogPatternRequest, DescribeLogPatternRequestDict
+from .describe_log_pattern_response import DescribeLogPatternResponse, DescribeLogPatternResponseDict
+from .describe_log_streams_request import DescribeLogStreamsRequest, DescribeLogStreamsRequestDict
+from .describe_log_streams_response import DescribeLogStreamsResponse, DescribeLogStreamsResponseDict
+from .describe_lookup_tables_request import DescribeLookupTablesRequest, DescribeLookupTablesRequestDict
+from .describe_lookup_tables_response import DescribeLookupTablesResponse, DescribeLookupTablesResponseDict
+from .describe_metric_filters_request import DescribeMetricFiltersRequest, DescribeMetricFiltersRequestDict
+from .describe_metric_filters_response import DescribeMetricFiltersResponse, DescribeMetricFiltersResponseDict
+from .describe_observation_request import DescribeObservationRequest, DescribeObservationRequestDict
+from .describe_observation_response import DescribeObservationResponse, DescribeObservationResponseDict
+from .describe_problem_observations_request import (
+    DescribeProblemObservationsRequest,
+    DescribeProblemObservationsRequestDict,
+)
+from .describe_problem_observations_response import (
+    DescribeProblemObservationsResponse,
+    DescribeProblemObservationsResponseDict,
+)
+from .describe_problem_request import DescribeProblemRequest, DescribeProblemRequestDict
+from .describe_problem_response import DescribeProblemResponse, DescribeProblemResponseDict
+from .describe_queries_request import DescribeQueriesRequest, DescribeQueriesRequestDict
+from .describe_queries_response import DescribeQueriesResponse, DescribeQueriesResponseDict
+from .describe_query_definitions_request import DescribeQueryDefinitionsRequest, DescribeQueryDefinitionsRequestDict
+from .describe_query_definitions_response import DescribeQueryDefinitionsResponse, DescribeQueryDefinitionsResponseDict
+from .describe_resource_policies_request import DescribeResourcePoliciesRequest, DescribeResourcePoliciesRequestDict
+from .describe_resource_policies_response import DescribeResourcePoliciesResponse, DescribeResourcePoliciesResponseDict
+from .describe_runtime_versions_response import DescribeRuntimeVersionsResponse, DescribeRuntimeVersionsResponseDict
+from .describe_subscription_filters_request import (
+    DescribeSubscriptionFiltersRequest,
+    DescribeSubscriptionFiltersRequestDict,
+)
+from .describe_subscription_filters_response import (
+    DescribeSubscriptionFiltersResponse,
+    DescribeSubscriptionFiltersResponseDict,
+)
+from .describe_workload_request import DescribeWorkloadRequest, DescribeWorkloadRequestDict
+from .describe_workload_response import DescribeWorkloadResponse, DescribeWorkloadResponseDict
+from .destination import Destination, DestinationDict
+from .destination_configuration import DestinationConfiguration, DestinationConfigurationDict
+from .dimension import Dimension, DimensionDict
+from .dimension_filter import DimensionFilter, DimensionFilterDict
+from .disable_alarm_actions_input import DisableAlarmActionsInput, DisableAlarmActionsInputDict
+from .disable_insight_rules_input import DisableInsightRulesInput, DisableInsightRulesInputDict
+from .disable_insight_rules_output import DisableInsightRulesOutput, DisableInsightRulesOutputDict
+from .disassociate_dataset_kms_key_input import DisassociateDatasetKmsKeyInput, DisassociateDatasetKmsKeyInputDict
+from .disassociate_kms_key_request import DisassociateKmsKeyRequest, DisassociateKmsKeyRequestDict
+from .disassociate_source_from_s3_table_integration_request import (
+    DisassociateSourceFromS3TableIntegrationRequest,
+    DisassociateSourceFromS3TableIntegrationRequestDict,
+)
+from .disassociate_source_from_s3_table_integration_response import (
+    DisassociateSourceFromS3TableIntegrationResponse,
+    DisassociateSourceFromS3TableIntegrationResponseDict,
+)
+from .dry_run_config_output import DryRunConfigOutput, DryRunConfigOutputDict
+from .dry_run_result import DryRunResult, DryRunResultDict
+from .edge import Edge, EdgeDict
+from .enable_alarm_actions_input import EnableAlarmActionsInput, EnableAlarmActionsInputDict
+from .enable_insight_rules_input import EnableInsightRulesInput, EnableInsightRulesInputDict
+from .enable_insight_rules_output import EnableInsightRulesOutput, EnableInsightRulesOutputDict
+from .engine_config import EngineConfig, EngineConfigDict
+from .entity import Entity, EntityDict
+from .entity_metric_data import EntityMetricData, EntityMetricDataDict
+from .evaluation_criteria import EvaluationCriteria, EvaluationCriteriaDict
+from .evaluation_window import EvaluationWindow, EvaluationWindowDict
+from .events_request import EventsRequest, EventsRequestDict
+from .exclusion_window import ExclusionWindow, ExclusionWindowDict
+from .exclusion_windows_request import ExclusionWindowsRequest, ExclusionWindowsRequestDict
+from .export_task import ExportTask, ExportTaskDict
+from .export_task_execution_info import ExportTaskExecutionInfo, ExportTaskExecutionInfoDict
+from .export_task_status import ExportTaskStatus, ExportTaskStatusDict
+from .field_index import FieldIndex, FieldIndexDict
+from .fields_data import FieldsData, FieldsDataDict
+from .filter_log_events_request import FilterLogEventsRequest, FilterLogEventsRequestDict
+from .filter_log_events_response import FilterLogEventsResponse, FilterLogEventsResponseDict
+from .filter_parameter import FilterParameter, FilterParameterDict
+from .filtered_log_event import FilteredLogEvent, FilteredLogEventDict
+from .get_alarm_mute_rule_input import GetAlarmMuteRuleInput, GetAlarmMuteRuleInputDict
+from .get_alarm_mute_rule_output import GetAlarmMuteRuleOutput, GetAlarmMuteRuleOutputDict
+from .get_app_monitor_data_response import GetAppMonitorDataResponse, GetAppMonitorDataResponseDict
+from .get_app_monitor_response import GetAppMonitorResponse, GetAppMonitorResponseDict
+from .get_canary_response import GetCanaryResponse, GetCanaryResponseDict
+from .get_canary_runs_response import GetCanaryRunsResponse, GetCanaryRunsResponseDict
+from .get_dashboard_input import GetDashboardInput, GetDashboardInputDict
+from .get_dashboard_output import GetDashboardOutput, GetDashboardOutputDict
+from .get_data_protection_policy_request import GetDataProtectionPolicyRequest, GetDataProtectionPolicyRequestDict
+from .get_data_protection_policy_response import GetDataProtectionPolicyResponse, GetDataProtectionPolicyResponseDict
+from .get_dataset_input import GetDatasetInput, GetDatasetInputDict
+from .get_dataset_output import GetDatasetOutput, GetDatasetOutputDict
+from .get_delivery_destination_policy_request import (
+    GetDeliveryDestinationPolicyRequest,
+    GetDeliveryDestinationPolicyRequestDict,
+)
+from .get_delivery_destination_policy_response import (
+    GetDeliveryDestinationPolicyResponse,
+    GetDeliveryDestinationPolicyResponseDict,
+)
+from .get_delivery_destination_request import GetDeliveryDestinationRequest, GetDeliveryDestinationRequestDict
+from .get_delivery_destination_response import GetDeliveryDestinationResponse, GetDeliveryDestinationResponseDict
+from .get_delivery_request import GetDeliveryRequest, GetDeliveryRequestDict
+from .get_delivery_response import GetDeliveryResponse, GetDeliveryResponseDict
+from .get_delivery_source_request import GetDeliverySourceRequest, GetDeliverySourceRequestDict
+from .get_delivery_source_response import GetDeliverySourceResponse, GetDeliverySourceResponseDict
+from .get_group_response import GetGroupResponse, GetGroupResponseDict
+from .get_health_event_output import GetHealthEventOutput, GetHealthEventOutputDict
+from .get_insight_rule_report_input import GetInsightRuleReportInput, GetInsightRuleReportInputDict
+from .get_insight_rule_report_output import GetInsightRuleReportOutput, GetInsightRuleReportOutputDict
+from .get_instrumentation_configuration_request import (
+    GetInstrumentationConfigurationRequest,
+    GetInstrumentationConfigurationRequestDict,
+)
+from .get_instrumentation_configuration_response import (
+    GetInstrumentationConfigurationResponse,
+    GetInstrumentationConfigurationResponseDict,
+)
+from .get_instrumentation_configuration_status_request import (
+    GetInstrumentationConfigurationStatusRequest,
+    GetInstrumentationConfigurationStatusRequestDict,
+)
+from .get_instrumentation_configuration_status_response import (
+    GetInstrumentationConfigurationStatusResponse,
+    GetInstrumentationConfigurationStatusResponseDict,
+)
+from .get_integration_request import GetIntegrationRequest, GetIntegrationRequestDict
+from .get_integration_response import GetIntegrationResponse, GetIntegrationResponseDict
+from .get_internet_event_output import GetInternetEventOutput, GetInternetEventOutputDict
+from .get_link_output import GetLinkOutput, GetLinkOutputDict
+from .get_link_request import GetLinkRequest, GetLinkRequestDict
+from .get_log_anomaly_detector_request import GetLogAnomalyDetectorRequest, GetLogAnomalyDetectorRequestDict
+from .get_log_anomaly_detector_response import GetLogAnomalyDetectorResponse, GetLogAnomalyDetectorResponseDict
+from .get_log_events_request import GetLogEventsRequest, GetLogEventsRequestDict
+from .get_log_events_response import GetLogEventsResponse, GetLogEventsResponseDict
+from .get_log_fields_request import GetLogFieldsRequest, GetLogFieldsRequestDict
+from .get_log_fields_response import GetLogFieldsResponse, GetLogFieldsResponseDict
+from .get_log_group_fields_request import GetLogGroupFieldsRequest, GetLogGroupFieldsRequestDict
+from .get_log_group_fields_response import GetLogGroupFieldsResponse, GetLogGroupFieldsResponseDict
+from .get_log_object_request import GetLogObjectRequest, GetLogObjectRequestDict
+from .get_log_object_response import GetLogObjectResponse, GetLogObjectResponseDict
+from .get_log_object_response_stream import GetLogObjectResponseStream, GetLogObjectResponseStreamDict
+from .get_log_record_request import GetLogRecordRequest, GetLogRecordRequestDict
+from .get_log_record_response import GetLogRecordResponse, GetLogRecordResponseDict
+from .get_lookup_table_request import GetLookupTableRequest, GetLookupTableRequestDict
+from .get_lookup_table_response import GetLookupTableResponse, GetLookupTableResponseDict
+from .get_metric_data_input import GetMetricDataInput, GetMetricDataInputDict
+from .get_metric_data_output import GetMetricDataOutput, GetMetricDataOutputDict
+from .get_metric_statistics_input import GetMetricStatisticsInput, GetMetricStatisticsInputDict
+from .get_metric_statistics_output import GetMetricStatisticsOutput, GetMetricStatisticsOutputDict
+from .get_metric_stream_input import GetMetricStreamInput, GetMetricStreamInputDict
+from .get_metric_stream_output import GetMetricStreamOutput, GetMetricStreamOutputDict
+from .get_metric_widget_image_input import GetMetricWidgetImageInput, GetMetricWidgetImageInputDict
+from .get_metric_widget_image_output import GetMetricWidgetImageOutput, GetMetricWidgetImageOutputDict
+from .get_monitor_output import GetMonitorOutput, GetMonitorOutputDict
+from .get_o_tel_enrichment_output import GetOTelEnrichmentOutput, GetOTelEnrichmentOutputDict
+from .get_query_results_output import GetQueryResultsOutput, GetQueryResultsOutputDict
+from .get_query_results_request import GetQueryResultsRequest, GetQueryResultsRequestDict
+from .get_query_results_response import GetQueryResultsResponse, GetQueryResultsResponseDict
+from .get_query_status_output import GetQueryStatusOutput, GetQueryStatusOutputDict
+from .get_resource_metrics_configuration_input import (
+    GetResourceMetricsConfigurationInput,
+    GetResourceMetricsConfigurationInputDict,
+)
+from .get_resource_metrics_configuration_output import (
+    GetResourceMetricsConfigurationOutput,
+    GetResourceMetricsConfigurationOutputDict,
+)
+from .get_resource_policy_response import GetResourcePolicyResponse, GetResourcePolicyResponseDict
+from .get_scheduled_query_history_request import GetScheduledQueryHistoryRequest, GetScheduledQueryHistoryRequestDict
+from .get_scheduled_query_history_response import GetScheduledQueryHistoryResponse, GetScheduledQueryHistoryResponseDict
+from .get_scheduled_query_request import GetScheduledQueryRequest, GetScheduledQueryRequestDict
+from .get_scheduled_query_response import GetScheduledQueryResponse, GetScheduledQueryResponseDict
+from .get_service_level_objective_output import GetServiceLevelObjectiveOutput, GetServiceLevelObjectiveOutputDict
+from .get_service_output import GetServiceOutput, GetServiceOutputDict
+from .get_sink_output import GetSinkOutput, GetSinkOutputDict
+from .get_sink_policy_output import GetSinkPolicyOutput, GetSinkPolicyOutputDict
+from .get_sink_policy_request import GetSinkPolicyRequest, GetSinkPolicyRequestDict
+from .get_sink_request import GetSinkRequest, GetSinkRequestDict
+from .get_storage_tier_policy_response import GetStorageTierPolicyResponse, GetStorageTierPolicyResponseDict
+from .get_transformer_request import GetTransformerRequest, GetTransformerRequestDict
+from .get_transformer_response import GetTransformerResponse, GetTransformerResponseDict
+from .goal import Goal, GoalDict
+from .grok import Grok, GrokDict
+from .group import Group, GroupDict
+from .group_associate_request import GroupAssociateRequest, GroupAssociateRequestDict
+from .group_disassociate_request import GroupDisassociateRequest, GroupDisassociateRequestDict
+from .group_request import GroupRequest, GroupRequestDict
+from .group_resources_request import GroupResourcesRequest, GroupResourcesRequestDict
+from .group_summary import GroupSummary, GroupSummaryDict
+from .grouping_attribute_definition import GroupingAttributeDefinition, GroupingAttributeDefinitionDict
+from .grouping_configuration import GroupingConfiguration, GroupingConfigurationDict
+from .grouping_configuration_request import GroupingConfigurationRequest, GroupingConfigurationRequestDict
+from .grouping_identifier import GroupingIdentifier, GroupingIdentifierDict
+from .groups_request import GroupsRequest, GroupsRequestDict
+from .health_event import HealthEvent, HealthEventDict
+from .health_events_config import HealthEventsConfig, HealthEventsConfigDict
+from .impacted_location import ImpactedLocation, ImpactedLocationDict
+from .import_batch import ImportBatch, ImportBatchDict
+from .import_filter import ImportFilter, ImportFilterDict
+from .import_model import ImportModel, ImportModelDict
+from .import_statistics import ImportStatistics, ImportStatisticsDict
+from .index_policy import IndexPolicy, IndexPolicyDict
+from .input_log_event import InputLogEvent, InputLogEventDict
+from .insight_rule import InsightRule, InsightRuleDict
+from .insight_rule_contributor import InsightRuleContributor, InsightRuleContributorDict
+from .insight_rule_contributor_datapoint import InsightRuleContributorDatapoint, InsightRuleContributorDatapointDict
+from .insight_rule_metric_datapoint import InsightRuleMetricDatapoint, InsightRuleMetricDatapointDict
+from .instrumentation_configuration import InstrumentationConfiguration, InstrumentationConfigurationDict
+from .instrumentation_configuration_status_report import (
+    InstrumentationConfigurationStatusReport,
+    InstrumentationConfigurationStatusReportDict,
+)
+from .instrumentation_configuration_without_service_env import (
+    InstrumentationConfigurationWithoutServiceEnv,
+    InstrumentationConfigurationWithoutServiceEnvDict,
+)
+from .instrumentation_configurations_page import (
+    InstrumentationConfigurationsPage,
+    InstrumentationConfigurationsPageDict,
+)
+from .instrumentation_status_event import InstrumentationStatusEvent, InstrumentationStatusEventDict
+from .integration_details import IntegrationDetails, IntegrationDetailsDict
+from .integration_summary import IntegrationSummary, IntegrationSummaryDict
+from .internal_failure_exception import InternalFailureException, InternalFailureExceptionDict
+from .internal_failure_exception_error import InternalFailureExceptionError, InternalFailureExceptionErrorDict
+from .internal_server_exception import InternalServerException, InternalServerExceptionDict
+from .internal_server_exception_error import InternalServerExceptionError, InternalServerExceptionErrorDict
+from .internal_service_fault import InternalServiceFault, InternalServiceFaultDict
+from .internal_service_fault_error import InternalServiceFaultError, InternalServiceFaultErrorDict
+from .internal_streaming_exception import InternalStreamingException, InternalStreamingExceptionDict
+from .internet_event_summary import InternetEventSummary, InternetEventSummaryDict
+from .internet_health import InternetHealth, InternetHealthDict
+from .internet_measurements_log_delivery import InternetMeasurementsLogDelivery, InternetMeasurementsLogDeliveryDict
+from .internetmonitor_conflict_exception import InternetmonitorConflictException, InternetmonitorConflictExceptionDict
+from .internetmonitor_conflict_exception_error import (
+    InternetmonitorConflictExceptionError,
+    InternetmonitorConflictExceptionErrorDict,
+)
+from .internetmonitor_resource_not_found_exception import (
+    InternetmonitorResourceNotFoundException,
+    InternetmonitorResourceNotFoundExceptionDict,
+)
+from .internetmonitor_resource_not_found_exception_error import (
+    InternetmonitorResourceNotFoundExceptionError,
+    InternetmonitorResourceNotFoundExceptionErrorDict,
+)
+from .internetmonitor_throttling_exception import (
+    InternetmonitorThrottlingException,
+    InternetmonitorThrottlingExceptionDict,
+)
+from .internetmonitor_throttling_exception_error import (
+    InternetmonitorThrottlingExceptionError,
+    InternetmonitorThrottlingExceptionErrorDict,
+)
+from .interval import Interval, IntervalDict
+from .invalid_format_fault import InvalidFormatFault, InvalidFormatFaultDict
+from .invalid_format_fault_error import InvalidFormatFaultError, InvalidFormatFaultErrorDict
+from .invalid_next_token import InvalidNextToken, InvalidNextTokenDict
+from .invalid_next_token_error import InvalidNextTokenError, InvalidNextTokenErrorDict
+from .invalid_operation_exception import InvalidOperationException, InvalidOperationExceptionDict
+from .invalid_operation_exception_error import InvalidOperationExceptionError, InvalidOperationExceptionErrorDict
+from .invalid_parameter_combination_exception import (
+    InvalidParameterCombinationException,
+    InvalidParameterCombinationExceptionDict,
+)
+from .invalid_parameter_combination_exception_error import (
+    InvalidParameterCombinationExceptionError,
+    InvalidParameterCombinationExceptionErrorDict,
+)
+from .invalid_parameter_exception import InvalidParameterException, InvalidParameterExceptionDict
+from .invalid_parameter_exception_error import InvalidParameterExceptionError, InvalidParameterExceptionErrorDict
+from .invalid_parameter_value_exception import InvalidParameterValueException, InvalidParameterValueExceptionDict
+from .invalid_parameter_value_exception_error import (
+    InvalidParameterValueExceptionError,
+    InvalidParameterValueExceptionErrorDict,
+)
+from .invalid_policy_revision_id_exception import InvalidPolicyRevisionIdException, InvalidPolicyRevisionIdExceptionDict
+from .invalid_policy_revision_id_exception_error import (
+    InvalidPolicyRevisionIdExceptionError,
+    InvalidPolicyRevisionIdExceptionErrorDict,
+)
+from .java_script_source_maps import JavaScriptSourceMaps, JavaScriptSourceMapsDict
+from .kms_access_denied_exception import KmsAccessDeniedException, KmsAccessDeniedExceptionDict
+from .kms_access_denied_exception_error import KmsAccessDeniedExceptionError, KmsAccessDeniedExceptionErrorDict
+from .label_options import LabelOptions, LabelOptionsDict
+from .limit_exceeded_fault import LimitExceededFault, LimitExceededFaultDict
+from .limit_exceeded_fault_error import LimitExceededFaultError, LimitExceededFaultErrorDict
+from .link_configuration import LinkConfiguration, LinkConfigurationDict
+from .list_aggregate_log_group_summaries_request import (
+    ListAggregateLogGroupSummariesRequest,
+    ListAggregateLogGroupSummariesRequestDict,
+)
+from .list_aggregate_log_group_summaries_response import (
+    ListAggregateLogGroupSummariesResponse,
+    ListAggregateLogGroupSummariesResponseDict,
+)
+from .list_alarm_mute_rules_input import ListAlarmMuteRulesInput, ListAlarmMuteRulesInputDict
+from .list_alarm_mute_rules_output import ListAlarmMuteRulesOutput, ListAlarmMuteRulesOutputDict
+from .list_anomalies_request import ListAnomaliesRequest, ListAnomaliesRequestDict
+from .list_anomalies_response import ListAnomaliesResponse, ListAnomaliesResponseDict
+from .list_app_monitors_response import ListAppMonitorsResponse, ListAppMonitorsResponseDict
+from .list_applications_request import ListApplicationsRequest, ListApplicationsRequestDict
+from .list_applications_response import ListApplicationsResponse, ListApplicationsResponseDict
+from .list_associated_groups_response import ListAssociatedGroupsResponse, ListAssociatedGroupsResponseDict
+from .list_attached_links_item import ListAttachedLinksItem, ListAttachedLinksItemDict
+from .list_attached_links_output import ListAttachedLinksOutput, ListAttachedLinksOutputDict
+from .list_attached_links_request import ListAttachedLinksRequest, ListAttachedLinksRequestDict
+from .list_audit_findings_output import ListAuditFindingsOutput, ListAuditFindingsOutputDict
+from .list_components_request import ListComponentsRequest, ListComponentsRequestDict
+from .list_components_response import ListComponentsResponse, ListComponentsResponseDict
+from .list_configuration_history_request import ListConfigurationHistoryRequest, ListConfigurationHistoryRequestDict
+from .list_configuration_history_response import ListConfigurationHistoryResponse, ListConfigurationHistoryResponseDict
+from .list_dashboards_input import ListDashboardsInput, ListDashboardsInputDict
+from .list_dashboards_output import ListDashboardsOutput, ListDashboardsOutputDict
+from .list_entity_events_output import ListEntityEventsOutput, ListEntityEventsOutputDict
+from .list_group_resources_response import ListGroupResourcesResponse, ListGroupResourcesResponseDict
+from .list_grouping_attribute_definitions_output import (
+    ListGroupingAttributeDefinitionsOutput,
+    ListGroupingAttributeDefinitionsOutputDict,
+)
+from .list_groups_response import ListGroupsResponse, ListGroupsResponseDict
+from .list_health_events_output import ListHealthEventsOutput, ListHealthEventsOutputDict
+from .list_instrumentation_configurations_request import (
+    ListInstrumentationConfigurationsRequest,
+    ListInstrumentationConfigurationsRequestDict,
+)
+from .list_integrations_request import ListIntegrationsRequest, ListIntegrationsRequestDict
+from .list_integrations_response import ListIntegrationsResponse, ListIntegrationsResponseDict
+from .list_internet_events_output import ListInternetEventsOutput, ListInternetEventsOutputDict
+from .list_links_item import ListLinksItem, ListLinksItemDict
+from .list_links_output import ListLinksOutput, ListLinksOutputDict
+from .list_links_request import ListLinksRequest, ListLinksRequestDict
+from .list_log_anomaly_detectors_request import ListLogAnomalyDetectorsRequest, ListLogAnomalyDetectorsRequestDict
+from .list_log_anomaly_detectors_response import ListLogAnomalyDetectorsResponse, ListLogAnomalyDetectorsResponseDict
+from .list_log_groups_for_query_request import ListLogGroupsForQueryRequest, ListLogGroupsForQueryRequestDict
+from .list_log_groups_for_query_response import ListLogGroupsForQueryResponse, ListLogGroupsForQueryResponseDict
+from .list_log_groups_request import ListLogGroupsRequest, ListLogGroupsRequestDict
+from .list_log_groups_response import ListLogGroupsResponse, ListLogGroupsResponseDict
+from .list_log_pattern_sets_request import ListLogPatternSetsRequest, ListLogPatternSetsRequestDict
+from .list_log_pattern_sets_response import ListLogPatternSetsResponse, ListLogPatternSetsResponseDict
+from .list_log_patterns_request import ListLogPatternsRequest, ListLogPatternsRequestDict
+from .list_log_patterns_response import ListLogPatternsResponse, ListLogPatternsResponseDict
+from .list_managed_insight_rules_input import ListManagedInsightRulesInput, ListManagedInsightRulesInputDict
+from .list_managed_insight_rules_output import ListManagedInsightRulesOutput, ListManagedInsightRulesOutputDict
+from .list_metric_streams_input import ListMetricStreamsInput, ListMetricStreamsInputDict
+from .list_metric_streams_output import ListMetricStreamsOutput, ListMetricStreamsOutputDict
+from .list_metrics_input import ListMetricsInput, ListMetricsInputDict
+from .list_metrics_output import ListMetricsOutput, ListMetricsOutputDict
+from .list_monitors_output import ListMonitorsOutput, ListMonitorsOutputDict
+from .list_problems_request import ListProblemsRequest, ListProblemsRequestDict
+from .list_problems_response import ListProblemsResponse, ListProblemsResponseDict
+from .list_rum_metrics_destinations_response import (
+    ListRumMetricsDestinationsResponse,
+    ListRumMetricsDestinationsResponseDict,
+)
+from .list_scheduled_queries_request import ListScheduledQueriesRequest, ListScheduledQueriesRequestDict
+from .list_scheduled_queries_response import ListScheduledQueriesResponse, ListScheduledQueriesResponseDict
+from .list_service_dependencies_output import ListServiceDependenciesOutput, ListServiceDependenciesOutputDict
+from .list_service_dependents_output import ListServiceDependentsOutput, ListServiceDependentsOutputDict
+from .list_service_level_objective_exclusion_windows_output import (
+    ListServiceLevelObjectiveExclusionWindowsOutput,
+    ListServiceLevelObjectiveExclusionWindowsOutputDict,
+)
+from .list_service_level_objectives_output import ListServiceLevelObjectivesOutput, ListServiceLevelObjectivesOutputDict
+from .list_service_operations_output import ListServiceOperationsOutput, ListServiceOperationsOutputDict
+from .list_service_states_output import ListServiceStatesOutput, ListServiceStatesOutputDict
+from .list_services_output import ListServicesOutput, ListServicesOutputDict
+from .list_sinks_item import ListSinksItem, ListSinksItemDict
+from .list_sinks_output import ListSinksOutput, ListSinksOutputDict
+from .list_sinks_request import ListSinksRequest, ListSinksRequestDict
+from .list_sources_for_s3_table_integration_request import (
+    ListSourcesForS3TableIntegrationRequest,
+    ListSourcesForS3TableIntegrationRequestDict,
+)
+from .list_sources_for_s3_table_integration_response import (
+    ListSourcesForS3TableIntegrationResponse,
+    ListSourcesForS3TableIntegrationResponseDict,
+)
+from .list_syslog_configurations_request import ListSyslogConfigurationsRequest, ListSyslogConfigurationsRequestDict
+from .list_syslog_configurations_response import ListSyslogConfigurationsResponse, ListSyslogConfigurationsResponseDict
+from .list_tags_for_resource_input import ListTagsForResourceInput, ListTagsForResourceInputDict
+from .list_tags_for_resource_output import ListTagsForResourceOutput, ListTagsForResourceOutputDict
+from .list_tags_log_group_request import ListTagsLogGroupRequest, ListTagsLogGroupRequestDict
+from .list_tags_log_group_response import ListTagsLogGroupResponse, ListTagsLogGroupResponseDict
+from .list_to_map import ListToMap, ListToMapDict
+from .list_workloads_request import ListWorkloadsRequest, ListWorkloadsRequestDict
+from .list_workloads_response import ListWorkloadsResponse, ListWorkloadsResponseDict
+from .live_tail_session_log_event import LiveTailSessionLogEvent, LiveTailSessionLogEventDict
+from .live_tail_session_metadata import LiveTailSessionMetadata, LiveTailSessionMetadataDict
+from .live_tail_session_start import LiveTailSessionStart, LiveTailSessionStartDict
+from .live_tail_session_update import LiveTailSessionUpdate, LiveTailSessionUpdateDict
+from .local_health_events_config import LocalHealthEventsConfig, LocalHealthEventsConfigDict
+from .location import Location, LocationDict
+from .location_identifier import LocationIdentifier, LocationIdentifierDict
+from .log_alarm import LogAlarm, LogAlarmDict
+from .log_event import LogEvent, LogEventDict
+from .log_field_type import LogFieldType, LogFieldTypeDict
+from .log_fields_list_item import LogFieldsListItem, LogFieldsListItemDict
+from .log_group import LogGroup, LogGroupDict
+from .log_group_configuration import LogGroupConfiguration, LogGroupConfigurationDict
+from .log_group_field import LogGroupField, LogGroupFieldDict
+from .log_group_impact import LogGroupImpact, LogGroupImpactDict
+from .log_group_summary import LogGroupSummary, LogGroupSummaryDict
+from .log_pattern import LogPattern, LogPatternDict
+from .log_stream import LogStream, LogStreamDict
+from .logs_anomaly_detector import LogsAnomalyDetector, LogsAnomalyDetectorDict
+from .logs_conflict_exception import LogsConflictException, LogsConflictExceptionDict
+from .logs_conflict_exception_error import LogsConflictExceptionError, LogsConflictExceptionErrorDict
+from .logs_entity import LogsEntity, LogsEntityDict
+from .logs_resource_not_found_exception import LogsResourceNotFoundException, LogsResourceNotFoundExceptionDict
+from .logs_resource_not_found_exception_error import (
+    LogsResourceNotFoundExceptionError,
+    LogsResourceNotFoundExceptionErrorDict,
+)
+from .lookup_table import LookupTable, LookupTableDict
+from .lookup_table_configuration import LookupTableConfiguration, LookupTableConfigurationDict
+from .lower_case_string import LowerCaseString, LowerCaseStringDict
+from .managed_rule import ManagedRule, ManagedRuleDict
+from .managed_rule_description import ManagedRuleDescription, ManagedRuleDescriptionDict
+from .managed_rule_state import ManagedRuleState, ManagedRuleStateDict
+from .message_data import MessageData, MessageDataDict
+from .metric import Metric, MetricDict
+from .metric_alarm import MetricAlarm, MetricAlarmDict
+from .metric_characteristics import MetricCharacteristics, MetricCharacteristicsDict
+from .metric_configuration import MetricConfiguration, MetricConfigurationDict
+from .metric_data_query import MetricDataQuery, MetricDataQueryDict
+from .metric_data_result import MetricDataResult, MetricDataResultDict
+from .metric_datum import MetricDatum, MetricDatumDict
+from .metric_definition import MetricDefinition, MetricDefinitionDict
+from .metric_definition_request import MetricDefinitionRequest, MetricDefinitionRequestDict
+from .metric_destination_summary import MetricDestinationSummary, MetricDestinationSummaryDict
+from .metric_filter import MetricFilter, MetricFilterDict
+from .metric_filter_match_record import MetricFilterMatchRecord, MetricFilterMatchRecordDict
+from .metric_graph import MetricGraph, MetricGraphDict
+from .metric_math_anomaly_detector import MetricMathAnomalyDetector, MetricMathAnomalyDetectorDict
+from .metric_reference import MetricReference, MetricReferenceDict
+from .metric_source import MetricSource, MetricSourceDict
+from .metric_stat import MetricStat, MetricStatDict
+from .metric_stream_entry import MetricStreamEntry, MetricStreamEntryDict
+from .metric_stream_filter import MetricStreamFilter, MetricStreamFilterDict
+from .metric_stream_statistics_configuration import (
+    MetricStreamStatisticsConfiguration,
+    MetricStreamStatisticsConfigurationDict,
+)
+from .metric_stream_statistics_metric import MetricStreamStatisticsMetric, MetricStreamStatisticsMetricDict
+from .metric_transformation import MetricTransformation, MetricTransformationDict
+from .monitor import Monitor, MonitorDict
+from .monitored_request_count_metric_data_queries import (
+    MonitoredRequestCountMetricDataQueries,
+    MonitoredRequestCountMetricDataQueriesDict,
+)
+from .move_key_entry import MoveKeyEntry, MoveKeyEntryDict
+from .move_keys import MoveKeys, MoveKeysDict
+from .multi_location_config import MultiLocationConfig, MultiLocationConfigDict
+from .mute_targets import MuteTargets, MuteTargetsDict
+from .network import Network, NetworkDict
+from .network_impairment import NetworkImpairment, NetworkImpairmentDict
+from .node import Node, NodeDict
+from .not_found_exception import NotFoundException, NotFoundExceptionDict
+from .not_found_exception_error import NotFoundExceptionError, NotFoundExceptionErrorDict
+from .o_tel_enrichment_metric_selector import OTelEnrichmentMetricSelector, OTelEnrichmentMetricSelectorDict
+from .oam_conflict_exception import OamConflictException, OamConflictExceptionDict
+from .oam_conflict_exception_error import OamConflictExceptionError, OamConflictExceptionErrorDict
+from .oam_internal_service_fault import OamInternalServiceFault, OamInternalServiceFaultDict
+from .oam_internal_service_fault_error import OamInternalServiceFaultError, OamInternalServiceFaultErrorDict
+from .oam_invalid_parameter_exception import OamInvalidParameterException, OamInvalidParameterExceptionDict
+from .oam_invalid_parameter_exception_error import (
+    OamInvalidParameterExceptionError,
+    OamInvalidParameterExceptionErrorDict,
+)
+from .oam_resource_not_found_exception import OamResourceNotFoundException, OamResourceNotFoundExceptionDict
+from .oam_resource_not_found_exception_error import (
+    OamResourceNotFoundExceptionError,
+    OamResourceNotFoundExceptionErrorDict,
+)
+from .oam_service_quota_exceeded_exception import OamServiceQuotaExceededException, OamServiceQuotaExceededExceptionDict
+from .oam_service_quota_exceeded_exception_error import (
+    OamServiceQuotaExceededExceptionError,
+    OamServiceQuotaExceededExceptionErrorDict,
+)
+from .observation import Observation, ObservationDict
+from .open_search_application import OpenSearchApplication, OpenSearchApplicationDict
+from .open_search_collection import OpenSearchCollection, OpenSearchCollectionDict
+from .open_search_data_access_policy import OpenSearchDataAccessPolicy, OpenSearchDataAccessPolicyDict
+from .open_search_data_source import OpenSearchDataSource, OpenSearchDataSourceDict
+from .open_search_encryption_policy import OpenSearchEncryptionPolicy, OpenSearchEncryptionPolicyDict
+from .open_search_integration_details import OpenSearchIntegrationDetails, OpenSearchIntegrationDetailsDict
+from .open_search_lifecycle_policy import OpenSearchLifecyclePolicy, OpenSearchLifecyclePolicyDict
+from .open_search_network_policy import OpenSearchNetworkPolicy, OpenSearchNetworkPolicyDict
+from .open_search_resource_config import OpenSearchResourceConfig, OpenSearchResourceConfigDict
+from .open_search_resource_status import OpenSearchResourceStatus, OpenSearchResourceStatusDict
+from .open_search_workspace import OpenSearchWorkspace, OpenSearchWorkspaceDict
+from .output_log_event import OutputLogEvent, OutputLogEventDict
+from .parse_cloudfront import ParseCloudfront, ParseCloudfrontDict
+from .parse_json import ParseJson, ParseJsonDict
+from .parse_key_value import ParseKeyValue, ParseKeyValueDict
+from .parse_postgres import ParsePostgres, ParsePostgresDict
+from .parse_route53 import ParseRoute53, ParseRoute53Dict
+from .parse_to_ocsf import ParseToOcsf, ParseToOcsfDict
+from .parse_vpc import ParseVpc, ParseVpcDict
+from .parse_waf import ParseWaf, ParseWafDict
+from .partial_failure import PartialFailure, PartialFailureDict
+from .pattern_token import PatternToken, PatternTokenDict
+from .performance_measurement import PerformanceMeasurement, PerformanceMeasurementDict
+from .policy import Policy, PolicyDict
+from .policy_not_found_exception import PolicyNotFoundException, PolicyNotFoundExceptionDict
+from .policy_not_found_exception_error import PolicyNotFoundExceptionError, PolicyNotFoundExceptionErrorDict
+from .problem import Problem, ProblemDict
+from .processor import Processor, ProcessorDict
+from .put_account_policy_request import PutAccountPolicyRequest, PutAccountPolicyRequestDict
+from .put_account_policy_response import PutAccountPolicyResponse, PutAccountPolicyResponseDict
+from .put_alarm_mute_rule_input import PutAlarmMuteRuleInput, PutAlarmMuteRuleInputDict
+from .put_anomaly_detector_input import PutAnomalyDetectorInput, PutAnomalyDetectorInputDict
+from .put_anomaly_detector_output import PutAnomalyDetectorOutput, PutAnomalyDetectorOutputDict
+from .put_bearer_token_authentication_request import (
+    PutBearerTokenAuthenticationRequest,
+    PutBearerTokenAuthenticationRequestDict,
+)
+from .put_composite_alarm_input import PutCompositeAlarmInput, PutCompositeAlarmInputDict
+from .put_dashboard_input import PutDashboardInput, PutDashboardInputDict
+from .put_dashboard_output import PutDashboardOutput, PutDashboardOutputDict
+from .put_data_protection_policy_request import PutDataProtectionPolicyRequest, PutDataProtectionPolicyRequestDict
+from .put_data_protection_policy_response import PutDataProtectionPolicyResponse, PutDataProtectionPolicyResponseDict
+from .put_delivery_destination_policy_request import (
+    PutDeliveryDestinationPolicyRequest,
+    PutDeliveryDestinationPolicyRequestDict,
+)
+from .put_delivery_destination_policy_response import (
+    PutDeliveryDestinationPolicyResponse,
+    PutDeliveryDestinationPolicyResponseDict,
+)
+from .put_delivery_destination_request import PutDeliveryDestinationRequest, PutDeliveryDestinationRequestDict
+from .put_delivery_destination_response import PutDeliveryDestinationResponse, PutDeliveryDestinationResponseDict
+from .put_delivery_source_request import PutDeliverySourceRequest, PutDeliverySourceRequestDict
+from .put_delivery_source_response import PutDeliverySourceResponse, PutDeliverySourceResponseDict
+from .put_destination_policy_request import PutDestinationPolicyRequest, PutDestinationPolicyRequestDict
+from .put_destination_request import PutDestinationRequest, PutDestinationRequestDict
+from .put_destination_response import PutDestinationResponse, PutDestinationResponseDict
+from .put_grouping_configuration_output import PutGroupingConfigurationOutput, PutGroupingConfigurationOutputDict
+from .put_index_policy_request import PutIndexPolicyRequest, PutIndexPolicyRequestDict
+from .put_index_policy_response import PutIndexPolicyResponse, PutIndexPolicyResponseDict
+from .put_insight_rule_input import PutInsightRuleInput, PutInsightRuleInputDict
+from .put_integration_request import PutIntegrationRequest, PutIntegrationRequestDict
+from .put_integration_response import PutIntegrationResponse, PutIntegrationResponseDict
+from .put_log_alarm_input import PutLogAlarmInput, PutLogAlarmInputDict
+from .put_log_events_request import PutLogEventsRequest, PutLogEventsRequestDict
+from .put_log_events_response import PutLogEventsResponse, PutLogEventsResponseDict
+from .put_log_group_deletion_protection_request import (
+    PutLogGroupDeletionProtectionRequest,
+    PutLogGroupDeletionProtectionRequestDict,
+)
+from .put_managed_insight_rules_input import PutManagedInsightRulesInput, PutManagedInsightRulesInputDict
+from .put_managed_insight_rules_output import PutManagedInsightRulesOutput, PutManagedInsightRulesOutputDict
+from .put_metric_alarm_input import PutMetricAlarmInput, PutMetricAlarmInputDict
+from .put_metric_data_input import PutMetricDataInput, PutMetricDataInputDict
+from .put_metric_filter_request import PutMetricFilterRequest, PutMetricFilterRequestDict
+from .put_metric_stream_input import PutMetricStreamInput, PutMetricStreamInputDict
+from .put_metric_stream_output import PutMetricStreamOutput, PutMetricStreamOutputDict
+from .put_query_definition_request import PutQueryDefinitionRequest, PutQueryDefinitionRequestDict
+from .put_query_definition_response import PutQueryDefinitionResponse, PutQueryDefinitionResponseDict
+from .put_resource_policy_request import PutResourcePolicyRequest, PutResourcePolicyRequestDict
+from .put_resource_policy_response import PutResourcePolicyResponse, PutResourcePolicyResponseDict
+from .put_retention_policy_request import PutRetentionPolicyRequest, PutRetentionPolicyRequestDict
+from .put_sink_policy_output import PutSinkPolicyOutput, PutSinkPolicyOutputDict
+from .put_sink_policy_request import PutSinkPolicyRequest, PutSinkPolicyRequestDict
+from .put_storage_tier_policy_request import PutStorageTierPolicyRequest, PutStorageTierPolicyRequestDict
+from .put_storage_tier_policy_response import PutStorageTierPolicyResponse, PutStorageTierPolicyResponseDict
+from .put_subscription_filter_request import PutSubscriptionFilterRequest, PutSubscriptionFilterRequestDict
+from .put_syslog_configuration_request import PutSyslogConfigurationRequest, PutSyslogConfigurationRequestDict
+from .put_transformer_request import PutTransformerRequest, PutTransformerRequestDict
+from .query_definition import QueryDefinition, QueryDefinitionDict
+from .query_field import QueryField, QueryFieldDict
+from .query_filter import QueryFilter, QueryFilterDict
+from .query_info import QueryInfo, QueryInfoDict
+from .query_parameter import QueryParameter, QueryParameterDict
+from .query_statistics import QueryStatistics, QueryStatisticsDict
+from .range import Range, RangeDict
+from .record_field import RecordField, RecordFieldDict
+from .recurrence_rule import RecurrenceRule, RecurrenceRuleDict
+from .rejected_entity_info import RejectedEntityInfo, RejectedEntityInfoDict
+from .rejected_log_events_info import RejectedLogEventsInfo, RejectedLogEventsInfoDict
+from .related_observations import RelatedObservations, RelatedObservationsDict
+from .remove_workload_request import RemoveWorkloadRequest, RemoveWorkloadRequestDict
+from .rename_key_entry import RenameKeyEntry, RenameKeyEntryDict
+from .rename_keys import RenameKeys, RenameKeysDict
+from .replica import Replica, ReplicaDict
+from .replication_status import ReplicationStatus, ReplicationStatusDict
+from .report_instrumentation_configuration_status_request import (
+    ReportInstrumentationConfigurationStatusRequest,
+    ReportInstrumentationConfigurationStatusRequestDict,
+)
+from .report_instrumentation_configuration_status_response import (
+    ReportInstrumentationConfigurationStatusResponse,
+    ReportInstrumentationConfigurationStatusResponseDict,
+)
+from .request_based_service_level_indicator import (
+    RequestBasedServiceLevelIndicator,
+    RequestBasedServiceLevelIndicatorDict,
+)
+from .request_based_service_level_indicator_config import (
+    RequestBasedServiceLevelIndicatorConfig,
+    RequestBasedServiceLevelIndicatorConfigDict,
+)
+from .request_based_service_level_indicator_metric import (
+    RequestBasedServiceLevelIndicatorMetric,
+    RequestBasedServiceLevelIndicatorMetricDict,
+)
+from .request_based_service_level_indicator_metric_config import (
+    RequestBasedServiceLevelIndicatorMetricConfig,
+    RequestBasedServiceLevelIndicatorMetricConfigDict,
+)
+from .request_entity_too_large_exception import RequestEntityTooLargeException, RequestEntityTooLargeExceptionDict
+from .request_entity_too_large_exception_error import (
+    RequestEntityTooLargeExceptionError,
+    RequestEntityTooLargeExceptionErrorDict,
+)
+from .resource_config import ResourceConfig, ResourceConfigDict
+from .resource_conflict import ResourceConflict, ResourceConflictDict
+from .resource_conflict_error import ResourceConflictError, ResourceConflictErrorDict
+from .resource_groups_request import ResourceGroupsRequest, ResourceGroupsRequestDict
+from .resource_in_use_exception import ResourceInUseException, ResourceInUseExceptionDict
+from .resource_in_use_exception_error import ResourceInUseExceptionError, ResourceInUseExceptionErrorDict
+from .resource_metric_selection import ResourceMetricSelection, ResourceMetricSelectionDict
+from .resource_metrics_configuration import ResourceMetricsConfiguration, ResourceMetricsConfigurationDict
+from .resource_not_found import ResourceNotFound, ResourceNotFoundDict
+from .resource_not_found_error import ResourceNotFoundError, ResourceNotFoundErrorDict
+from .resource_not_found_exception import ResourceNotFoundException, ResourceNotFoundExceptionDict
+from .resource_not_found_exception_error import ResourceNotFoundExceptionError, ResourceNotFoundExceptionErrorDict
+from .resource_policy import ResourcePolicy, ResourcePolicyDict
+from .result_field import ResultField, ResultFieldDict
+from .retry_config_input import RetryConfigInput, RetryConfigInputDict
+from .retry_config_output import RetryConfigOutput, RetryConfigOutputDict
+from .rolling_interval import RollingInterval, RollingIntervalDict
+from .rolling_interval_amazon_cloud_watch_slo_api import (
+    RollingIntervalAmazonCloudWatchSloApi,
+    RollingIntervalAmazonCloudWatchSloApiDict,
+)
+from .round_trip_time import RoundTripTime, RoundTripTimeDict
+from .rule import Rule, RuleDict
+from .rum_access_denied_exception import RumAccessDeniedException, RumAccessDeniedExceptionDict
+from .rum_access_denied_exception_error import RumAccessDeniedExceptionError, RumAccessDeniedExceptionErrorDict
+from .rum_conflict_exception import RumConflictException, RumConflictExceptionDict
+from .rum_conflict_exception_error import RumConflictExceptionError, RumConflictExceptionErrorDict
+from .rum_event import RumEvent, RumEventDict
+from .rum_internal_server_exception import RumInternalServerException, RumInternalServerExceptionDict
+from .rum_internal_server_exception_error import RumInternalServerExceptionError, RumInternalServerExceptionErrorDict
+from .rum_put_resource_policy_response import RumPutResourcePolicyResponse, RumPutResourcePolicyResponseDict
+from .rum_resource_not_found_exception import RumResourceNotFoundException, RumResourceNotFoundExceptionDict
+from .rum_resource_not_found_exception_error import (
+    RumResourceNotFoundExceptionError,
+    RumResourceNotFoundExceptionErrorDict,
+)
+from .rum_service_quota_exceeded_exception import RumServiceQuotaExceededException, RumServiceQuotaExceededExceptionDict
+from .rum_service_quota_exceeded_exception_error import (
+    RumServiceQuotaExceededExceptionError,
+    RumServiceQuotaExceededExceptionErrorDict,
+)
+from .rum_validation_exception import RumValidationException, RumValidationExceptionDict
+from .rum_validation_exception_error import RumValidationExceptionError, RumValidationExceptionErrorDict
+from .rummetrics_metrics_request import RummetricsMetricsRequest, RummetricsMetricsRequestDict
+from .rummetrics_metrics_request_update_rum_metric_definition import (
+    RummetricsMetricsRequestUpdateRumMetricDefinition,
+    RummetricsMetricsRequestUpdateRumMetricDefinitionDict,
+)
+from .rummetrics_metricsdestination_request import (
+    RummetricsMetricsdestinationRequest,
+    RummetricsMetricsdestinationRequestDict,
+)
+from .runtime_version import RuntimeVersion, RuntimeVersionDict
+from .runtime_versions_request import RuntimeVersionsRequest, RuntimeVersionsRequestDict
+from .s3_config import S3Config, S3ConfigDict
+from .s3_configuration import S3Configuration, S3ConfigurationDict
+from .s3_delivery_configuration import S3DeliveryConfiguration, S3DeliveryConfigurationDict
+from .s3_encryption_config import S3EncryptionConfig, S3EncryptionConfigDict
+from .s3_table_integration_source import S3TableIntegrationSource, S3TableIntegrationSourceDict
+from .s3_tables_integration import S3TablesIntegration, S3TablesIntegrationDict
+from .schedule import Schedule, ScheduleDict
+from .schedule_configuration import ScheduleConfiguration, ScheduleConfigurationDict
+from .scheduled_query_configuration import ScheduledQueryConfiguration, ScheduledQueryConfigurationDict
+from .scheduled_query_destination import ScheduledQueryDestination, ScheduledQueryDestinationDict
+from .scheduled_query_summary import ScheduledQuerySummary, ScheduledQuerySummaryDict
+from .searched_log_stream import SearchedLogStream, SearchedLogStreamDict
+from .selection_config import SelectionConfig, SelectionConfigDict
+from .service import Service, ServiceDict
+from .service_dependencies_request import ServiceDependenciesRequest, ServiceDependenciesRequestDict
+from .service_dependency import ServiceDependency, ServiceDependencyDict
+from .service_dependent import ServiceDependent, ServiceDependentDict
+from .service_dependents_request import ServiceDependentsRequest, ServiceDependentsRequestDict
+from .service_entity import ServiceEntity, ServiceEntityDict
+from .service_group import ServiceGroup, ServiceGroupDict
+from .service_level_indicator import ServiceLevelIndicator, ServiceLevelIndicatorDict
+from .service_level_indicator_config import ServiceLevelIndicatorConfig, ServiceLevelIndicatorConfigDict
+from .service_level_indicator_metric import ServiceLevelIndicatorMetric, ServiceLevelIndicatorMetricDict
+from .service_level_indicator_metric_config import (
+    ServiceLevelIndicatorMetricConfig,
+    ServiceLevelIndicatorMetricConfigDict,
+)
+from .service_level_objective import ServiceLevelObjective, ServiceLevelObjectiveDict
+from .service_level_objective_budget_report import (
+    ServiceLevelObjectiveBudgetReport,
+    ServiceLevelObjectiveBudgetReportDict,
+)
+from .service_level_objective_budget_report_error import (
+    ServiceLevelObjectiveBudgetReportError,
+    ServiceLevelObjectiveBudgetReportErrorDict,
+)
+from .service_level_objective_entity import ServiceLevelObjectiveEntity, ServiceLevelObjectiveEntityDict
+from .service_level_objective_summary import ServiceLevelObjectiveSummary, ServiceLevelObjectiveSummaryDict
+from .service_operation import ServiceOperation, ServiceOperationDict
+from .service_operation_entity import ServiceOperationEntity, ServiceOperationEntityDict
+from .service_operations_request import ServiceOperationsRequest, ServiceOperationsRequestDict
+from .service_quota_exceeded_exception import ServiceQuotaExceededException, ServiceQuotaExceededExceptionDict
+from .service_quota_exceeded_exception_error import (
+    ServiceQuotaExceededExceptionError,
+    ServiceQuotaExceededExceptionErrorDict,
+)
+from .service_request import ServiceRequest, ServiceRequestDict
+from .service_state import ServiceState, ServiceStateDict
+from .service_states_request import ServiceStatesRequest, ServiceStatesRequestDict
+from .service_summary import ServiceSummary, ServiceSummaryDict
+from .service_unavailable_exception import ServiceUnavailableException, ServiceUnavailableExceptionDict
+from .service_unavailable_exception_error import ServiceUnavailableExceptionError, ServiceUnavailableExceptionErrorDict
+from .session_streaming_exception import SessionStreamingException, SessionStreamingExceptionDict
+from .session_timeout_exception import SessionTimeoutException, SessionTimeoutExceptionDict
+from .set_alarm_state_input import SetAlarmStateInput, SetAlarmStateInputDict
+from .single_metric_anomaly_detector import SingleMetricAnomalyDetector, SingleMetricAnomalyDetectorDict
+from .slo_request import SloRequest, SloRequestDict
+from .slo_request_update_service_level_objective import (
+    SloRequestUpdateServiceLevelObjective,
+    SloRequestUpdateServiceLevelObjectiveDict,
+)
+from .slos_request import SlosRequest, SlosRequestDict
+from .split_string import SplitString, SplitStringDict
+from .split_string_entry import SplitStringEntry, SplitStringEntryDict
+from .start_canary_dry_run_response import StartCanaryDryRunResponse, StartCanaryDryRunResponseDict
+from .start_live_tail_request import StartLiveTailRequest, StartLiveTailRequestDict
+from .start_live_tail_response import StartLiveTailResponse, StartLiveTailResponseDict
+from .start_live_tail_response_stream import StartLiveTailResponseStream, StartLiveTailResponseStreamDict
+from .start_metric_streams_input import StartMetricStreamsInput, StartMetricStreamsInputDict
+from .start_o_tel_enrichment_input import StartOTelEnrichmentInput, StartOTelEnrichmentInputDict
+from .start_o_tel_enrichment_output import StartOTelEnrichmentOutput, StartOTelEnrichmentOutputDict
+from .start_query_output import StartQueryOutput, StartQueryOutputDict
+from .start_query_request import StartQueryRequest, StartQueryRequestDict
+from .start_query_response import StartQueryResponse, StartQueryResponseDict
+from .statistic_set import StatisticSet, StatisticSetDict
+from .stop_metric_streams_input import StopMetricStreamsInput, StopMetricStreamsInputDict
+from .stop_query_request import StopQueryRequest, StopQueryRequestDict
+from .stop_query_response import StopQueryResponse, StopQueryResponseDict
+from .subscription_filter import SubscriptionFilter, SubscriptionFilterDict
+from .substitute_string import SubstituteString, SubstituteStringDict
+from .substitute_string_entry import SubstituteStringEntry, SubstituteStringEntryDict
+from .suppression_period import SuppressionPeriod, SuppressionPeriodDict
+from .synthetics_access_denied_exception import SyntheticsAccessDeniedException, SyntheticsAccessDeniedExceptionDict
+from .synthetics_access_denied_exception_error import (
+    SyntheticsAccessDeniedExceptionError,
+    SyntheticsAccessDeniedExceptionErrorDict,
+)
+from .synthetics_internal_server_exception import (
+    SyntheticsInternalServerException,
+    SyntheticsInternalServerExceptionDict,
+)
+from .synthetics_internal_server_exception_error import (
+    SyntheticsInternalServerExceptionError,
+    SyntheticsInternalServerExceptionErrorDict,
+)
+from .synthetics_list_tags_for_resource_response import (
+    SyntheticsListTagsForResourceResponse,
+    SyntheticsListTagsForResourceResponseDict,
+)
+from .synthetics_resource_not_found_exception import (
+    SyntheticsResourceNotFoundException,
+    SyntheticsResourceNotFoundExceptionDict,
+)
+from .synthetics_resource_not_found_exception_error import (
+    SyntheticsResourceNotFoundExceptionError,
+    SyntheticsResourceNotFoundExceptionErrorDict,
+)
+from .synthetics_service_quota_exceeded_exception import (
+    SyntheticsServiceQuotaExceededException,
+    SyntheticsServiceQuotaExceededExceptionDict,
+)
+from .synthetics_service_quota_exceeded_exception_error import (
+    SyntheticsServiceQuotaExceededExceptionError,
+    SyntheticsServiceQuotaExceededExceptionErrorDict,
+)
+from .synthetics_validation_exception import SyntheticsValidationException, SyntheticsValidationExceptionDict
+from .synthetics_validation_exception_error import (
+    SyntheticsValidationExceptionError,
+    SyntheticsValidationExceptionErrorDict,
+)
+from .syslog_configuration import SyslogConfiguration, SyslogConfigurationDict
+from .tag_filter import TagFilter, TagFilterDict
+from .tag_log_group_request import TagLogGroupRequest, TagLogGroupRequestDict
+from .tag_model import TagModel, TagModelDict
+from .tag_resource_input import TagResourceInput, TagResourceInputDict
+from .tag_resource_request import TagResourceRequest, TagResourceRequestDict
+from .tags_request import TagsRequest, TagsRequestDict
+from .test_metric_filter_request import TestMetricFilterRequest, TestMetricFilterRequestDict
+from .test_metric_filter_response import TestMetricFilterResponse, TestMetricFilterResponseDict
+from .test_transformer_request import TestTransformerRequest, TestTransformerRequestDict
+from .test_transformer_response import TestTransformerResponse, TestTransformerResponseDict
+from .throttling_exception import ThrottlingException, ThrottlingExceptionDict
+from .throttling_exception_error import ThrottlingExceptionError, ThrottlingExceptionErrorDict
+from .time_range import TimeRange, TimeRangeDict
+from .too_many_requests_exception import TooManyRequestsException, TooManyRequestsExceptionDict
+from .too_many_requests_exception_error import TooManyRequestsExceptionError, TooManyRequestsExceptionErrorDict
+from .too_many_tags_exception import TooManyTagsException, TooManyTagsExceptionDict
+from .too_many_tags_exception_error import TooManyTagsExceptionError, TooManyTagsExceptionErrorDict
+from .transformed_log_record import TransformedLogRecord, TransformedLogRecordDict
+from .trigger_history_record import TriggerHistoryRecord, TriggerHistoryRecordDict
+from .trim_string import TrimString, TrimStringDict
+from .type_converter import TypeConverter, TypeConverterDict
+from .type_converter_entry import TypeConverterEntry, TypeConverterEntryDict
+from .unprocessed_status_event import UnprocessedStatusEvent, UnprocessedStatusEventDict
+from .untag_log_group_request import UntagLogGroupRequest, UntagLogGroupRequestDict
+from .untag_resource_input import UntagResourceInput, UntagResourceInputDict
+from .untag_resource_request import UntagResourceRequest, UntagResourceRequestDict
+from .update_anomaly_request import UpdateAnomalyRequest, UpdateAnomalyRequestDict
+from .update_application_request import UpdateApplicationRequest, UpdateApplicationRequestDict
+from .update_application_response import UpdateApplicationResponse, UpdateApplicationResponseDict
+from .update_component_configuration_request import (
+    UpdateComponentConfigurationRequest,
+    UpdateComponentConfigurationRequestDict,
+)
+from .update_component_request import UpdateComponentRequest, UpdateComponentRequestDict
+from .update_delivery_configuration_request import (
+    UpdateDeliveryConfigurationRequest,
+    UpdateDeliveryConfigurationRequestDict,
+)
+from .update_link_output import UpdateLinkOutput, UpdateLinkOutputDict
+from .update_link_request import UpdateLinkRequest, UpdateLinkRequestDict
+from .update_log_anomaly_detector_request import UpdateLogAnomalyDetectorRequest, UpdateLogAnomalyDetectorRequestDict
+from .update_log_pattern_request import UpdateLogPatternRequest, UpdateLogPatternRequestDict
+from .update_log_pattern_response import UpdateLogPatternResponse, UpdateLogPatternResponseDict
+from .update_lookup_table_request import UpdateLookupTableRequest, UpdateLookupTableRequestDict
+from .update_lookup_table_response import UpdateLookupTableResponse, UpdateLookupTableResponseDict
+from .update_monitor_output import UpdateMonitorOutput, UpdateMonitorOutputDict
+from .update_o_tel_enrichment_input import UpdateOTelEnrichmentInput, UpdateOTelEnrichmentInputDict
+from .update_o_tel_enrichment_output import UpdateOTelEnrichmentOutput, UpdateOTelEnrichmentOutputDict
+from .update_problem_request import UpdateProblemRequest, UpdateProblemRequestDict
+from .update_resource_metrics_configuration_input import (
+    UpdateResourceMetricsConfigurationInput,
+    UpdateResourceMetricsConfigurationInputDict,
+)
+from .update_resource_metrics_configuration_output import (
+    UpdateResourceMetricsConfigurationOutput,
+    UpdateResourceMetricsConfigurationOutputDict,
+)
+from .update_scheduled_query_request import UpdateScheduledQueryRequest, UpdateScheduledQueryRequestDict
+from .update_scheduled_query_response import UpdateScheduledQueryResponse, UpdateScheduledQueryResponseDict
+from .update_service_level_objective_output import (
+    UpdateServiceLevelObjectiveOutput,
+    UpdateServiceLevelObjectiveOutputDict,
+)
+from .update_workload_request import UpdateWorkloadRequest, UpdateWorkloadRequestDict
+from .update_workload_response import UpdateWorkloadResponse, UpdateWorkloadResponseDict
+from .upper_case_string import UpperCaseString, UpperCaseStringDict
+from .user_details import UserDetails, UserDetailsDict
+from .v20210603_monitors_queries_request import V20210603MonitorsQueriesRequest, V20210603MonitorsQueriesRequestDict
+from .v20210603_monitors_request import V20210603MonitorsRequest, V20210603MonitorsRequestDict
+from .v20210603_monitors_request_update_monitor import (
+    V20210603MonitorsRequestUpdateMonitor,
+    V20210603MonitorsRequestUpdateMonitorDict,
+)
+from .validation_exception import ValidationException, ValidationExceptionDict
+from .validation_exception_error import ValidationExceptionError, ValidationExceptionErrorDict
+from .visual_reference_input import VisualReferenceInput, VisualReferenceInputDict
+from .visual_reference_output import VisualReferenceOutput, VisualReferenceOutputDict
+from .vpc_config_input import VpcConfigInput, VpcConfigInputDict
+from .vpc_config_output import VpcConfigOutput, VpcConfigOutputDict
+from .wall_clock_window import WallClockWindow, WallClockWindowDict
+from .warm_up_configuration import WarmUpConfiguration, WarmUpConfigurationDict
+from .window import Window, WindowDict
+from .workload import Workload, WorkloadDict
+from .workload_configuration import WorkloadConfiguration, WorkloadConfigurationDict
+
+__all__ = [
+    "enums",
+    "AccessDeniedException",
+    "AccessDeniedExceptionDict",
+    "AccessDeniedExceptionError",
+    "AccessDeniedExceptionErrorDict",
+    "AccountPolicy",
+    "AccountPolicyDict",
+    "ActionConfiguration",
+    "ActionConfigurationDict",
+    "AddKeyEntry",
+    "AddKeyEntryDict",
+    "AddKeys",
+    "AddKeysDict",
+    "AddReplicaLocationInput",
+    "AddReplicaLocationInputDict",
+    "AddWorkloadRequest",
+    "AddWorkloadRequestDict",
+    "AddWorkloadResponse",
+    "AddWorkloadResponseDict",
+    "AggregateLogGroupSummary",
+    "AggregateLogGroupSummaryDict",
+    "AlarmContributor",
+    "AlarmContributorDict",
+    "AlarmHistoryItem",
+    "AlarmHistoryItemDict",
+    "AlarmMuteRuleSummary",
+    "AlarmMuteRuleSummaryDict",
+    "AlarmPromQlCriteria",
+    "AlarmPromQlCriteriaDict",
+    "AlarmTagsPropagation",
+    "AlarmTagsPropagationDict",
+    "Anomaly",
+    "AnomalyDetector",
+    "AnomalyDetectorConfiguration",
+    "AnomalyDetectorConfigurationDict",
+    "AnomalyDetectorDict",
+    "AnomalyDict",
+    "AppMonitor",
+    "AppMonitorConfiguration",
+    "AppMonitorConfigurationDict",
+    "AppMonitorDetails",
+    "AppMonitorDetailsDict",
+    "AppMonitorDict",
+    "AppMonitorSummary",
+    "AppMonitorSummaryDict",
+    "ApplicationComponent",
+    "ApplicationComponentDict",
+    "ApplicationInfo",
+    "ApplicationInfoDict",
+    "ApplicationSignalsAccessDeniedException",
+    "ApplicationSignalsAccessDeniedExceptionDict",
+    "ApplicationSignalsAccessDeniedExceptionError",
+    "ApplicationSignalsAccessDeniedExceptionErrorDict",
+    "ApplicationSignalsConflictException",
+    "ApplicationSignalsConflictExceptionDict",
+    "ApplicationSignalsConflictExceptionError",
+    "ApplicationSignalsConflictExceptionErrorDict",
+    "ApplicationSignalsListTagsForResourceResponse",
+    "ApplicationSignalsListTagsForResourceResponseDict",
+    "ApplicationSignalsMetric",
+    "ApplicationSignalsMetricDataQuery",
+    "ApplicationSignalsMetricDataQueryDict",
+    "ApplicationSignalsMetricDict",
+    "ApplicationSignalsMetricStat",
+    "ApplicationSignalsMetricStatDict",
+    "ApplicationSignalsResourceNotFoundException",
+    "ApplicationSignalsResourceNotFoundExceptionDict",
+    "ApplicationSignalsResourceNotFoundExceptionError",
+    "ApplicationSignalsResourceNotFoundExceptionErrorDict",
+    "ApplicationSignalsServiceQuotaExceededException",
+    "ApplicationSignalsServiceQuotaExceededExceptionDict",
+    "ApplicationSignalsServiceQuotaExceededExceptionError",
+    "ApplicationSignalsServiceQuotaExceededExceptionErrorDict",
+    "ApplicationSignalsThrottlingException",
+    "ApplicationSignalsThrottlingExceptionDict",
+    "ApplicationSignalsThrottlingExceptionError",
+    "ApplicationSignalsThrottlingExceptionErrorDict",
+    "ApplicationinsightsAccessDeniedException",
+    "ApplicationinsightsAccessDeniedExceptionDict",
+    "ApplicationinsightsAccessDeniedExceptionError",
+    "ApplicationinsightsAccessDeniedExceptionErrorDict",
+    "ApplicationinsightsInternalServerException",
+    "ApplicationinsightsInternalServerExceptionDict",
+    "ApplicationinsightsInternalServerExceptionError",
+    "ApplicationinsightsInternalServerExceptionErrorDict",
+    "ApplicationinsightsResourceNotFoundException",
+    "ApplicationinsightsResourceNotFoundExceptionDict",
+    "ApplicationinsightsResourceNotFoundExceptionError",
+    "ApplicationinsightsResourceNotFoundExceptionErrorDict",
+    "ApplicationinsightsTag",
+    "ApplicationinsightsTagDict",
+    "ApplicationinsightsValidationException",
+    "ApplicationinsightsValidationExceptionDict",
+    "ApplicationinsightsValidationExceptionError",
+    "ApplicationinsightsValidationExceptionErrorDict",
+    "AppmonitorDataRequest",
+    "AppmonitorDataRequestDict",
+    "AppmonitorPolicyRequest",
+    "AppmonitorPolicyRequestDict",
+    "AppmonitorRequest",
+    "AppmonitorRequestDict",
+    "AppmonitorRequestUpdateAppMonitor",
+    "AppmonitorRequestUpdateAppMonitorDict",
+    "AppmonitorsRequest",
+    "AppmonitorsRequestDict",
+    "ArtifactConfigInput",
+    "ArtifactConfigInputDict",
+    "ArtifactConfigOutput",
+    "ArtifactConfigOutputDict",
+    "AssociateDatasetKmsKeyInput",
+    "AssociateDatasetKmsKeyInputDict",
+    "AssociateKmsKeyRequest",
+    "AssociateKmsKeyRequestDict",
+    "AssociateSourceToS3TableIntegrationRequest",
+    "AssociateSourceToS3TableIntegrationRequestDict",
+    "AssociateSourceToS3TableIntegrationResponse",
+    "AssociateSourceToS3TableIntegrationResponseDict",
+    "AttributeFilter",
+    "AttributeFilterDict",
+    "AuditFinding",
+    "AuditFindingDict",
+    "AuditFindingsRequest",
+    "AuditFindingsRequestDict",
+    "AuditTarget",
+    "AuditTargetDict",
+    "AuditTargetEntity",
+    "AuditTargetEntityDict",
+    "AuditorResult",
+    "AuditorResultDict",
+    "AvailabilityMeasurement",
+    "AvailabilityMeasurementDict",
+    "BadRequestException",
+    "BadRequestExceptionDict",
+    "BadRequestExceptionError",
+    "BadRequestExceptionErrorDict",
+    "BaseScreenshot",
+    "BaseScreenshotDict",
+    "BatchCreateRumMetricDefinitionsError",
+    "BatchCreateRumMetricDefinitionsErrorDict",
+    "BatchCreateRumMetricDefinitionsResponse",
+    "BatchCreateRumMetricDefinitionsResponseDict",
+    "BatchDeleteByResourceArns",
+    "BatchDeleteByResourceArnsDict",
+    "BatchDeleteDeletionTarget",
+    "BatchDeleteDeletionTargetDict",
+    "BatchDeleteError",
+    "BatchDeleteErrorDict",
+    "BatchDeleteInstrumentationConfigurationsRequest",
+    "BatchDeleteInstrumentationConfigurationsRequestDict",
+    "BatchDeleteInstrumentationConfigurationsResponse",
+    "BatchDeleteInstrumentationConfigurationsResponseDict",
+    "BatchDeleteRumMetricDefinitionsError",
+    "BatchDeleteRumMetricDefinitionsErrorDict",
+    "BatchDeleteRumMetricDefinitionsResponse",
+    "BatchDeleteRumMetricDefinitionsResponseDict",
+    "BatchDeleteScope",
+    "BatchDeleteScopeDict",
+    "BatchDeleteSuccessfulDeletion",
+    "BatchDeleteSuccessfulDeletionDict",
+    "BatchGetRumMetricDefinitionsResponse",
+    "BatchGetRumMetricDefinitionsResponseDict",
+    "BatchGetServiceLevelObjectiveBudgetReportOutput",
+    "BatchGetServiceLevelObjectiveBudgetReportOutputDict",
+    "BatchUpdateExclusionWindowsError",
+    "BatchUpdateExclusionWindowsErrorDict",
+    "BatchUpdateExclusionWindowsOutput",
+    "BatchUpdateExclusionWindowsOutputDict",
+    "BrowserConfig",
+    "BrowserConfigDict",
+    "BudgetReportRequest",
+    "BudgetReportRequestDict",
+    "BurnRateConfiguration",
+    "BurnRateConfigurationDict",
+    "CalendarInterval",
+    "CalendarIntervalDict",
+    "CanariesLastRunRequest",
+    "CanariesLastRunRequestDict",
+    "CanariesRequest",
+    "CanariesRequestDict",
+    "Canary",
+    "CanaryCodeInput",
+    "CanaryCodeInputDict",
+    "CanaryCodeOutput",
+    "CanaryCodeOutputDict",
+    "CanaryDict",
+    "CanaryDryRunConfigOutput",
+    "CanaryDryRunConfigOutputDict",
+    "CanaryDryRunStartRequest",
+    "CanaryDryRunStartRequestDict",
+    "CanaryEntity",
+    "CanaryEntityDict",
+    "CanaryLastRun",
+    "CanaryLastRunDict",
+    "CanaryRequest",
+    "CanaryRequestDict",
+    "CanaryRequestUpdateCanary",
+    "CanaryRequestUpdateCanaryDict",
+    "CanaryRun",
+    "CanaryRunConfigInput",
+    "CanaryRunConfigInputDict",
+    "CanaryRunConfigOutput",
+    "CanaryRunConfigOutputDict",
+    "CanaryRunDict",
+    "CanaryRunStatus",
+    "CanaryRunStatusDict",
+    "CanaryRunTimeline",
+    "CanaryRunTimelineDict",
+    "CanaryRunsRequest",
+    "CanaryRunsRequestDict",
+    "CanaryScheduleInput",
+    "CanaryScheduleInputDict",
+    "CanaryScheduleOutput",
+    "CanaryScheduleOutputDict",
+    "CanaryStatus",
+    "CanaryStatusAmazonCloudWatchOperationsApi",
+    "CanaryStatusAmazonCloudWatchOperationsApiDict",
+    "CanaryStatusDict",
+    "CanaryTimeline",
+    "CanaryTimelineDict",
+    "CancelExportTaskRequest",
+    "CancelExportTaskRequestDict",
+    "CancelImportTaskRequest",
+    "CancelImportTaskRequestDict",
+    "CancelImportTaskResponse",
+    "CancelImportTaskResponseDict",
+    "CaptureConfiguration",
+    "CaptureConfigurationDict",
+    "CaptureLimitsConfig",
+    "CaptureLimitsConfigDict",
+    "ChangeEvent",
+    "ChangeEventDict",
+    "ClientLocation",
+    "ClientLocationDict",
+    "CodeCaptureConfiguration",
+    "CodeCaptureConfigurationDict",
+    "CodeLocation",
+    "CodeLocationDict",
+    "CompositeAlarm",
+    "CompositeAlarmDict",
+    "CompositeSliComponent",
+    "CompositeSliComponentDict",
+    "CompositeSliConfig",
+    "CompositeSliConfigDict",
+    "ConcurrentModificationException",
+    "ConcurrentModificationExceptionDict",
+    "ConcurrentModificationExceptionError",
+    "ConcurrentModificationExceptionErrorDict",
+    "ConfigurationEvent",
+    "ConfigurationEventDict",
+    "ConfigurationTemplate",
+    "ConfigurationTemplateDeliveryConfigValues",
+    "ConfigurationTemplateDeliveryConfigValuesDict",
+    "ConfigurationTemplateDict",
+    "ConflictException",
+    "ConflictExceptionDict",
+    "ConflictExceptionError",
+    "ConflictExceptionErrorDict",
+    "CopyValue",
+    "CopyValueDict",
+    "CopyValueEntry",
+    "CopyValueEntryDict",
+    "CreateAppMonitorResponse",
+    "CreateAppMonitorResponseDict",
+    "CreateApplicationRequest",
+    "CreateApplicationRequestDict",
+    "CreateApplicationResponse",
+    "CreateApplicationResponseDict",
+    "CreateCanaryResponse",
+    "CreateCanaryResponseDict",
+    "CreateComponentRequest",
+    "CreateComponentRequestDict",
+    "CreateDeliveryRequest",
+    "CreateDeliveryRequestDict",
+    "CreateDeliveryResponse",
+    "CreateDeliveryResponseDict",
+    "CreateExportTaskRequest",
+    "CreateExportTaskRequestDict",
+    "CreateExportTaskResponse",
+    "CreateExportTaskResponseDict",
+    "CreateGroupResponse",
+    "CreateGroupResponseDict",
+    "CreateImportTaskRequest",
+    "CreateImportTaskRequestDict",
+    "CreateImportTaskResponse",
+    "CreateImportTaskResponseDict",
+    "CreateInstrumentationConfigurationRequest",
+    "CreateInstrumentationConfigurationRequestDict",
+    "CreateInstrumentationConfigurationResponse",
+    "CreateInstrumentationConfigurationResponseDict",
+    "CreateLinkOutput",
+    "CreateLinkOutputDict",
+    "CreateLinkRequest",
+    "CreateLinkRequestDict",
+    "CreateLogAnomalyDetectorRequest",
+    "CreateLogAnomalyDetectorRequestDict",
+    "CreateLogAnomalyDetectorResponse",
+    "CreateLogAnomalyDetectorResponseDict",
+    "CreateLogGroupRequest",
+    "CreateLogGroupRequestDict",
+    "CreateLogPatternRequest",
+    "CreateLogPatternRequestDict",
+    "CreateLogPatternResponse",
+    "CreateLogPatternResponseDict",
+    "CreateLogStreamRequest",
+    "CreateLogStreamRequestDict",
+    "CreateLookupTableRequest",
+    "CreateLookupTableRequestDict",
+    "CreateLookupTableResponse",
+    "CreateLookupTableResponseDict",
+    "CreateMonitorOutput",
+    "CreateMonitorOutputDict",
+    "CreateResourceMetricsConfigurationInput",
+    "CreateResourceMetricsConfigurationInputDict",
+    "CreateResourceMetricsConfigurationOutput",
+    "CreateResourceMetricsConfigurationOutputDict",
+    "CreateScheduledQueryRequest",
+    "CreateScheduledQueryRequestDict",
+    "CreateScheduledQueryResponse",
+    "CreateScheduledQueryResponseDict",
+    "CreateServiceLevelObjectiveOutput",
+    "CreateServiceLevelObjectiveOutputDict",
+    "CreateSinkOutput",
+    "CreateSinkOutputDict",
+    "CreateSinkRequest",
+    "CreateSinkRequestDict",
+    "Csv",
+    "CsvDict",
+    "CustomEvents",
+    "CustomEventsDict",
+    "CwLog",
+    "CwLogDict",
+    "DashboardEntry",
+    "DashboardEntryDict",
+    "DashboardInvalidInputError",
+    "DashboardInvalidInputErrorDict",
+    "DashboardInvalidInputErrorError",
+    "DashboardInvalidInputErrorErrorDict",
+    "DashboardNotFoundError",
+    "DashboardNotFoundErrorDict",
+    "DashboardNotFoundErrorError",
+    "DashboardNotFoundErrorErrorDict",
+    "DashboardValidationMessage",
+    "DashboardValidationMessageDict",
+    "DataAlreadyAcceptedException",
+    "DataAlreadyAcceptedExceptionDict",
+    "DataAlreadyAcceptedExceptionError",
+    "DataAlreadyAcceptedExceptionErrorDict",
+    "DataSource",
+    "DataSourceDict",
+    "DataSourceFilter",
+    "DataSourceFilterDict",
+    "DataStorage",
+    "DataStorageDict",
+    "Datapoint",
+    "DatapointDict",
+    "DateTimeConverterModel",
+    "DateTimeConverterModelDict",
+    "DeleteAccountPolicyRequest",
+    "DeleteAccountPolicyRequestDict",
+    "DeleteAccountPolicyResponse",
+    "DeleteAccountPolicyResponseDict",
+    "DeleteAlarmMuteRuleInput",
+    "DeleteAlarmMuteRuleInputDict",
+    "DeleteAlarmsInput",
+    "DeleteAlarmsInputDict",
+    "DeleteAnomalyDetectorInput",
+    "DeleteAnomalyDetectorInputDict",
+    "DeleteApplicationRequest",
+    "DeleteApplicationRequestDict",
+    "DeleteComponentRequest",
+    "DeleteComponentRequestDict",
+    "DeleteDashboardsInput",
+    "DeleteDashboardsInputDict",
+    "DeleteDataProtectionPolicyRequest",
+    "DeleteDataProtectionPolicyRequestDict",
+    "DeleteDeliveryDestinationPolicyRequest",
+    "DeleteDeliveryDestinationPolicyRequestDict",
+    "DeleteDeliveryDestinationRequest",
+    "DeleteDeliveryDestinationRequestDict",
+    "DeleteDeliveryRequest",
+    "DeleteDeliveryRequestDict",
+    "DeleteDeliverySourceRequest",
+    "DeleteDeliverySourceRequestDict",
+    "DeleteDestinationRequest",
+    "DeleteDestinationRequestDict",
+    "DeleteIndexPolicyRequest",
+    "DeleteIndexPolicyRequestDict",
+    "DeleteInsightRulesInput",
+    "DeleteInsightRulesInputDict",
+    "DeleteInsightRulesOutput",
+    "DeleteInsightRulesOutputDict",
+    "DeleteInstrumentationConfigurationRequest",
+    "DeleteInstrumentationConfigurationRequestDict",
+    "DeleteInstrumentationConfigurationResponse",
+    "DeleteInstrumentationConfigurationResponseDict",
+    "DeleteIntegrationRequest",
+    "DeleteIntegrationRequestDict",
+    "DeleteKeys",
+    "DeleteKeysDict",
+    "DeleteLinkRequest",
+    "DeleteLinkRequestDict",
+    "DeleteLogAnomalyDetectorRequest",
+    "DeleteLogAnomalyDetectorRequestDict",
+    "DeleteLogGroupRequest",
+    "DeleteLogGroupRequestDict",
+    "DeleteLogPatternRequest",
+    "DeleteLogPatternRequestDict",
+    "DeleteLogStreamRequest",
+    "DeleteLogStreamRequestDict",
+    "DeleteLookupTableRequest",
+    "DeleteLookupTableRequestDict",
+    "DeleteMetricFilterRequest",
+    "DeleteMetricFilterRequestDict",
+    "DeleteMetricStreamInput",
+    "DeleteMetricStreamInputDict",
+    "DeleteQueryDefinitionRequest",
+    "DeleteQueryDefinitionRequestDict",
+    "DeleteQueryDefinitionResponse",
+    "DeleteQueryDefinitionResponseDict",
+    "DeleteResourceMetricsConfigurationInput",
+    "DeleteResourceMetricsConfigurationInputDict",
+    "DeleteResourcePolicyRequest",
+    "DeleteResourcePolicyRequestDict",
+    "DeleteResourcePolicyResponse",
+    "DeleteResourcePolicyResponseDict",
+    "DeleteRetentionPolicyRequest",
+    "DeleteRetentionPolicyRequestDict",
+    "DeleteScheduledQueryRequest",
+    "DeleteScheduledQueryRequestDict",
+    "DeleteSinkRequest",
+    "DeleteSinkRequestDict",
+    "DeleteSubscriptionFilterRequest",
+    "DeleteSubscriptionFilterRequestDict",
+    "DeleteSyslogConfigurationRequest",
+    "DeleteSyslogConfigurationRequestDict",
+    "DeleteTransformerRequest",
+    "DeleteTransformerRequestDict",
+    "Delivery",
+    "DeliveryDestination",
+    "DeliveryDestinationConfiguration",
+    "DeliveryDestinationConfigurationDict",
+    "DeliveryDestinationDict",
+    "DeliveryDict",
+    "DeliverySource",
+    "DeliverySourceConfigurationSchema",
+    "DeliverySourceConfigurationSchemaDict",
+    "DeliverySourceDict",
+    "DeobfuscationConfiguration",
+    "DeobfuscationConfigurationDict",
+    "Dependency",
+    "DependencyAmazonCloudWatchOperationsApi",
+    "DependencyAmazonCloudWatchOperationsApiDict",
+    "DependencyConfig",
+    "DependencyConfigDict",
+    "DependencyDict",
+    "DependencyGraph",
+    "DependencyGraphDict",
+    "DescribeAccountPoliciesRequest",
+    "DescribeAccountPoliciesRequestDict",
+    "DescribeAccountPoliciesResponse",
+    "DescribeAccountPoliciesResponseDict",
+    "DescribeAlarmContributorsInput",
+    "DescribeAlarmContributorsInputDict",
+    "DescribeAlarmContributorsOutput",
+    "DescribeAlarmContributorsOutputDict",
+    "DescribeAlarmHistoryInput",
+    "DescribeAlarmHistoryInputDict",
+    "DescribeAlarmHistoryOutput",
+    "DescribeAlarmHistoryOutputDict",
+    "DescribeAlarmsForMetricInput",
+    "DescribeAlarmsForMetricInputDict",
+    "DescribeAlarmsForMetricOutput",
+    "DescribeAlarmsForMetricOutputDict",
+    "DescribeAlarmsInput",
+    "DescribeAlarmsInputDict",
+    "DescribeAlarmsOutput",
+    "DescribeAlarmsOutputDict",
+    "DescribeAnomalyDetectorsInput",
+    "DescribeAnomalyDetectorsInputDict",
+    "DescribeAnomalyDetectorsOutput",
+    "DescribeAnomalyDetectorsOutputDict",
+    "DescribeApplicationRequest",
+    "DescribeApplicationRequestDict",
+    "DescribeApplicationResponse",
+    "DescribeApplicationResponseDict",
+    "DescribeCanariesLastRunResponse",
+    "DescribeCanariesLastRunResponseDict",
+    "DescribeCanariesResponse",
+    "DescribeCanariesResponseDict",
+    "DescribeComponentConfigurationRecommendationRequest",
+    "DescribeComponentConfigurationRecommendationRequestDict",
+    "DescribeComponentConfigurationRecommendationResponse",
+    "DescribeComponentConfigurationRecommendationResponseDict",
+    "DescribeComponentConfigurationRequest",
+    "DescribeComponentConfigurationRequestDict",
+    "DescribeComponentConfigurationResponse",
+    "DescribeComponentConfigurationResponseDict",
+    "DescribeComponentRequest",
+    "DescribeComponentRequestDict",
+    "DescribeComponentResponse",
+    "DescribeComponentResponseDict",
+    "DescribeConfigurationTemplatesRequest",
+    "DescribeConfigurationTemplatesRequestDict",
+    "DescribeConfigurationTemplatesResponse",
+    "DescribeConfigurationTemplatesResponseDict",
+    "DescribeDeliveriesRequest",
+    "DescribeDeliveriesRequestDict",
+    "DescribeDeliveriesResponse",
+    "DescribeDeliveriesResponseDict",
+    "DescribeDeliveryDestinationsRequest",
+    "DescribeDeliveryDestinationsRequestDict",
+    "DescribeDeliveryDestinationsResponse",
+    "DescribeDeliveryDestinationsResponseDict",
+    "DescribeDeliverySourcesRequest",
+    "DescribeDeliverySourcesRequestDict",
+    "DescribeDeliverySourcesResponse",
+    "DescribeDeliverySourcesResponseDict",
+    "DescribeDestinationsRequest",
+    "DescribeDestinationsRequestDict",
+    "DescribeDestinationsResponse",
+    "DescribeDestinationsResponseDict",
+    "DescribeExportTasksRequest",
+    "DescribeExportTasksRequestDict",
+    "DescribeExportTasksResponse",
+    "DescribeExportTasksResponseDict",
+    "DescribeFieldIndexesRequest",
+    "DescribeFieldIndexesRequestDict",
+    "DescribeFieldIndexesResponse",
+    "DescribeFieldIndexesResponseDict",
+    "DescribeImportTaskBatchesRequest",
+    "DescribeImportTaskBatchesRequestDict",
+    "DescribeImportTaskBatchesResponse",
+    "DescribeImportTaskBatchesResponseDict",
+    "DescribeImportTasksRequest",
+    "DescribeImportTasksRequestDict",
+    "DescribeImportTasksResponse",
+    "DescribeImportTasksResponseDict",
+    "DescribeIndexPoliciesRequest",
+    "DescribeIndexPoliciesRequestDict",
+    "DescribeIndexPoliciesResponse",
+    "DescribeIndexPoliciesResponseDict",
+    "DescribeInsightRulesInput",
+    "DescribeInsightRulesInputDict",
+    "DescribeInsightRulesOutput",
+    "DescribeInsightRulesOutputDict",
+    "DescribeLogGroupsRequest",
+    "DescribeLogGroupsRequestDict",
+    "DescribeLogGroupsResponse",
+    "DescribeLogGroupsResponseDict",
+    "DescribeLogPatternRequest",
+    "DescribeLogPatternRequestDict",
+    "DescribeLogPatternResponse",
+    "DescribeLogPatternResponseDict",
+    "DescribeLogStreamsRequest",
+    "DescribeLogStreamsRequestDict",
+    "DescribeLogStreamsResponse",
+    "DescribeLogStreamsResponseDict",
+    "DescribeLookupTablesRequest",
+    "DescribeLookupTablesRequestDict",
+    "DescribeLookupTablesResponse",
+    "DescribeLookupTablesResponseDict",
+    "DescribeMetricFiltersRequest",
+    "DescribeMetricFiltersRequestDict",
+    "DescribeMetricFiltersResponse",
+    "DescribeMetricFiltersResponseDict",
+    "DescribeObservationRequest",
+    "DescribeObservationRequestDict",
+    "DescribeObservationResponse",
+    "DescribeObservationResponseDict",
+    "DescribeProblemObservationsRequest",
+    "DescribeProblemObservationsRequestDict",
+    "DescribeProblemObservationsResponse",
+    "DescribeProblemObservationsResponseDict",
+    "DescribeProblemRequest",
+    "DescribeProblemRequestDict",
+    "DescribeProblemResponse",
+    "DescribeProblemResponseDict",
+    "DescribeQueriesRequest",
+    "DescribeQueriesRequestDict",
+    "DescribeQueriesResponse",
+    "DescribeQueriesResponseDict",
+    "DescribeQueryDefinitionsRequest",
+    "DescribeQueryDefinitionsRequestDict",
+    "DescribeQueryDefinitionsResponse",
+    "DescribeQueryDefinitionsResponseDict",
+    "DescribeResourcePoliciesRequest",
+    "DescribeResourcePoliciesRequestDict",
+    "DescribeResourcePoliciesResponse",
+    "DescribeResourcePoliciesResponseDict",
+    "DescribeRuntimeVersionsResponse",
+    "DescribeRuntimeVersionsResponseDict",
+    "DescribeSubscriptionFiltersRequest",
+    "DescribeSubscriptionFiltersRequestDict",
+    "DescribeSubscriptionFiltersResponse",
+    "DescribeSubscriptionFiltersResponseDict",
+    "DescribeWorkloadRequest",
+    "DescribeWorkloadRequestDict",
+    "DescribeWorkloadResponse",
+    "DescribeWorkloadResponseDict",
+    "Destination",
+    "DestinationConfiguration",
+    "DestinationConfigurationDict",
+    "DestinationDict",
+    "Dimension",
+    "DimensionDict",
+    "DimensionFilter",
+    "DimensionFilterDict",
+    "DisableAlarmActionsInput",
+    "DisableAlarmActionsInputDict",
+    "DisableInsightRulesInput",
+    "DisableInsightRulesInputDict",
+    "DisableInsightRulesOutput",
+    "DisableInsightRulesOutputDict",
+    "DisassociateDatasetKmsKeyInput",
+    "DisassociateDatasetKmsKeyInputDict",
+    "DisassociateKmsKeyRequest",
+    "DisassociateKmsKeyRequestDict",
+    "DisassociateSourceFromS3TableIntegrationRequest",
+    "DisassociateSourceFromS3TableIntegrationRequestDict",
+    "DisassociateSourceFromS3TableIntegrationResponse",
+    "DisassociateSourceFromS3TableIntegrationResponseDict",
+    "DryRunConfigOutput",
+    "DryRunConfigOutputDict",
+    "DryRunResult",
+    "DryRunResultDict",
+    "Edge",
+    "EdgeDict",
+    "EnableAlarmActionsInput",
+    "EnableAlarmActionsInputDict",
+    "EnableInsightRulesInput",
+    "EnableInsightRulesInputDict",
+    "EnableInsightRulesOutput",
+    "EnableInsightRulesOutputDict",
+    "EngineConfig",
+    "EngineConfigDict",
+    "Entity",
+    "EntityDict",
+    "EntityMetricData",
+    "EntityMetricDataDict",
+    "EvaluationCriteria",
+    "EvaluationCriteriaDict",
+    "EvaluationWindow",
+    "EvaluationWindowDict",
+    "EventsRequest",
+    "EventsRequestDict",
+    "ExclusionWindow",
+    "ExclusionWindowDict",
+    "ExclusionWindowsRequest",
+    "ExclusionWindowsRequestDict",
+    "ExportTask",
+    "ExportTaskDict",
+    "ExportTaskExecutionInfo",
+    "ExportTaskExecutionInfoDict",
+    "ExportTaskStatus",
+    "ExportTaskStatusDict",
+    "FieldIndex",
+    "FieldIndexDict",
+    "FieldsData",
+    "FieldsDataDict",
+    "FilterLogEventsRequest",
+    "FilterLogEventsRequestDict",
+    "FilterLogEventsResponse",
+    "FilterLogEventsResponseDict",
+    "FilterParameter",
+    "FilterParameterDict",
+    "FilteredLogEvent",
+    "FilteredLogEventDict",
+    "GetAlarmMuteRuleInput",
+    "GetAlarmMuteRuleInputDict",
+    "GetAlarmMuteRuleOutput",
+    "GetAlarmMuteRuleOutputDict",
+    "GetAppMonitorDataResponse",
+    "GetAppMonitorDataResponseDict",
+    "GetAppMonitorResponse",
+    "GetAppMonitorResponseDict",
+    "GetCanaryResponse",
+    "GetCanaryResponseDict",
+    "GetCanaryRunsResponse",
+    "GetCanaryRunsResponseDict",
+    "GetDashboardInput",
+    "GetDashboardInputDict",
+    "GetDashboardOutput",
+    "GetDashboardOutputDict",
+    "GetDataProtectionPolicyRequest",
+    "GetDataProtectionPolicyRequestDict",
+    "GetDataProtectionPolicyResponse",
+    "GetDataProtectionPolicyResponseDict",
+    "GetDatasetInput",
+    "GetDatasetInputDict",
+    "GetDatasetOutput",
+    "GetDatasetOutputDict",
+    "GetDeliveryDestinationPolicyRequest",
+    "GetDeliveryDestinationPolicyRequestDict",
+    "GetDeliveryDestinationPolicyResponse",
+    "GetDeliveryDestinationPolicyResponseDict",
+    "GetDeliveryDestinationRequest",
+    "GetDeliveryDestinationRequestDict",
+    "GetDeliveryDestinationResponse",
+    "GetDeliveryDestinationResponseDict",
+    "GetDeliveryRequest",
+    "GetDeliveryRequestDict",
+    "GetDeliveryResponse",
+    "GetDeliveryResponseDict",
+    "GetDeliverySourceRequest",
+    "GetDeliverySourceRequestDict",
+    "GetDeliverySourceResponse",
+    "GetDeliverySourceResponseDict",
+    "GetGroupResponse",
+    "GetGroupResponseDict",
+    "GetHealthEventOutput",
+    "GetHealthEventOutputDict",
+    "GetInsightRuleReportInput",
+    "GetInsightRuleReportInputDict",
+    "GetInsightRuleReportOutput",
+    "GetInsightRuleReportOutputDict",
+    "GetInstrumentationConfigurationRequest",
+    "GetInstrumentationConfigurationRequestDict",
+    "GetInstrumentationConfigurationResponse",
+    "GetInstrumentationConfigurationResponseDict",
+    "GetInstrumentationConfigurationStatusRequest",
+    "GetInstrumentationConfigurationStatusRequestDict",
+    "GetInstrumentationConfigurationStatusResponse",
+    "GetInstrumentationConfigurationStatusResponseDict",
+    "GetIntegrationRequest",
+    "GetIntegrationRequestDict",
+    "GetIntegrationResponse",
+    "GetIntegrationResponseDict",
+    "GetInternetEventOutput",
+    "GetInternetEventOutputDict",
+    "GetLinkOutput",
+    "GetLinkOutputDict",
+    "GetLinkRequest",
+    "GetLinkRequestDict",
+    "GetLogAnomalyDetectorRequest",
+    "GetLogAnomalyDetectorRequestDict",
+    "GetLogAnomalyDetectorResponse",
+    "GetLogAnomalyDetectorResponseDict",
+    "GetLogEventsRequest",
+    "GetLogEventsRequestDict",
+    "GetLogEventsResponse",
+    "GetLogEventsResponseDict",
+    "GetLogFieldsRequest",
+    "GetLogFieldsRequestDict",
+    "GetLogFieldsResponse",
+    "GetLogFieldsResponseDict",
+    "GetLogGroupFieldsRequest",
+    "GetLogGroupFieldsRequestDict",
+    "GetLogGroupFieldsResponse",
+    "GetLogGroupFieldsResponseDict",
+    "GetLogObjectRequest",
+    "GetLogObjectRequestDict",
+    "GetLogObjectResponse",
+    "GetLogObjectResponseDict",
+    "GetLogObjectResponseStream",
+    "GetLogObjectResponseStreamDict",
+    "GetLogRecordRequest",
+    "GetLogRecordRequestDict",
+    "GetLogRecordResponse",
+    "GetLogRecordResponseDict",
+    "GetLookupTableRequest",
+    "GetLookupTableRequestDict",
+    "GetLookupTableResponse",
+    "GetLookupTableResponseDict",
+    "GetMetricDataInput",
+    "GetMetricDataInputDict",
+    "GetMetricDataOutput",
+    "GetMetricDataOutputDict",
+    "GetMetricStatisticsInput",
+    "GetMetricStatisticsInputDict",
+    "GetMetricStatisticsOutput",
+    "GetMetricStatisticsOutputDict",
+    "GetMetricStreamInput",
+    "GetMetricStreamInputDict",
+    "GetMetricStreamOutput",
+    "GetMetricStreamOutputDict",
+    "GetMetricWidgetImageInput",
+    "GetMetricWidgetImageInputDict",
+    "GetMetricWidgetImageOutput",
+    "GetMetricWidgetImageOutputDict",
+    "GetMonitorOutput",
+    "GetMonitorOutputDict",
+    "GetOTelEnrichmentOutput",
+    "GetOTelEnrichmentOutputDict",
+    "GetQueryResultsOutput",
+    "GetQueryResultsOutputDict",
+    "GetQueryResultsRequest",
+    "GetQueryResultsRequestDict",
+    "GetQueryResultsResponse",
+    "GetQueryResultsResponseDict",
+    "GetQueryStatusOutput",
+    "GetQueryStatusOutputDict",
+    "GetResourceMetricsConfigurationInput",
+    "GetResourceMetricsConfigurationInputDict",
+    "GetResourceMetricsConfigurationOutput",
+    "GetResourceMetricsConfigurationOutputDict",
+    "GetResourcePolicyResponse",
+    "GetResourcePolicyResponseDict",
+    "GetScheduledQueryHistoryRequest",
+    "GetScheduledQueryHistoryRequestDict",
+    "GetScheduledQueryHistoryResponse",
+    "GetScheduledQueryHistoryResponseDict",
+    "GetScheduledQueryRequest",
+    "GetScheduledQueryRequestDict",
+    "GetScheduledQueryResponse",
+    "GetScheduledQueryResponseDict",
+    "GetServiceLevelObjectiveOutput",
+    "GetServiceLevelObjectiveOutputDict",
+    "GetServiceOutput",
+    "GetServiceOutputDict",
+    "GetSinkOutput",
+    "GetSinkOutputDict",
+    "GetSinkPolicyOutput",
+    "GetSinkPolicyOutputDict",
+    "GetSinkPolicyRequest",
+    "GetSinkPolicyRequestDict",
+    "GetSinkRequest",
+    "GetSinkRequestDict",
+    "GetStorageTierPolicyResponse",
+    "GetStorageTierPolicyResponseDict",
+    "GetTransformerRequest",
+    "GetTransformerRequestDict",
+    "GetTransformerResponse",
+    "GetTransformerResponseDict",
+    "Goal",
+    "GoalDict",
+    "Grok",
+    "GrokDict",
+    "Group",
+    "GroupAssociateRequest",
+    "GroupAssociateRequestDict",
+    "GroupDict",
+    "GroupDisassociateRequest",
+    "GroupDisassociateRequestDict",
+    "GroupRequest",
+    "GroupRequestDict",
+    "GroupResourcesRequest",
+    "GroupResourcesRequestDict",
+    "GroupSummary",
+    "GroupSummaryDict",
+    "GroupingAttributeDefinition",
+    "GroupingAttributeDefinitionDict",
+    "GroupingConfiguration",
+    "GroupingConfigurationDict",
+    "GroupingConfigurationRequest",
+    "GroupingConfigurationRequestDict",
+    "GroupingIdentifier",
+    "GroupingIdentifierDict",
+    "GroupsRequest",
+    "GroupsRequestDict",
+    "HealthEvent",
+    "HealthEventDict",
+    "HealthEventsConfig",
+    "HealthEventsConfigDict",
+    "ImpactedLocation",
+    "ImpactedLocationDict",
+    "ImportBatch",
+    "ImportBatchDict",
+    "ImportFilter",
+    "ImportFilterDict",
+    "ImportModel",
+    "ImportModelDict",
+    "ImportStatistics",
+    "ImportStatisticsDict",
+    "IndexPolicy",
+    "IndexPolicyDict",
+    "InputLogEvent",
+    "InputLogEventDict",
+    "InsightRule",
+    "InsightRuleContributor",
+    "InsightRuleContributorDatapoint",
+    "InsightRuleContributorDatapointDict",
+    "InsightRuleContributorDict",
+    "InsightRuleDict",
+    "InsightRuleMetricDatapoint",
+    "InsightRuleMetricDatapointDict",
+    "InstrumentationConfiguration",
+    "InstrumentationConfigurationDict",
+    "InstrumentationConfigurationStatusReport",
+    "InstrumentationConfigurationStatusReportDict",
+    "InstrumentationConfigurationWithoutServiceEnv",
+    "InstrumentationConfigurationWithoutServiceEnvDict",
+    "InstrumentationConfigurationsPage",
+    "InstrumentationConfigurationsPageDict",
+    "InstrumentationStatusEvent",
+    "InstrumentationStatusEventDict",
+    "IntegrationDetails",
+    "IntegrationDetailsDict",
+    "IntegrationSummary",
+    "IntegrationSummaryDict",
+    "InternalFailureException",
+    "InternalFailureExceptionDict",
+    "InternalFailureExceptionError",
+    "InternalFailureExceptionErrorDict",
+    "InternalServerException",
+    "InternalServerExceptionDict",
+    "InternalServerExceptionError",
+    "InternalServerExceptionErrorDict",
+    "InternalServiceFault",
+    "InternalServiceFaultDict",
+    "InternalServiceFaultError",
+    "InternalServiceFaultErrorDict",
+    "InternalStreamingException",
+    "InternalStreamingExceptionDict",
+    "InternetEventSummary",
+    "InternetEventSummaryDict",
+    "InternetHealth",
+    "InternetHealthDict",
+    "InternetMeasurementsLogDelivery",
+    "InternetMeasurementsLogDeliveryDict",
+    "InternetmonitorConflictException",
+    "InternetmonitorConflictExceptionDict",
+    "InternetmonitorConflictExceptionError",
+    "InternetmonitorConflictExceptionErrorDict",
+    "InternetmonitorResourceNotFoundException",
+    "InternetmonitorResourceNotFoundExceptionDict",
+    "InternetmonitorResourceNotFoundExceptionError",
+    "InternetmonitorResourceNotFoundExceptionErrorDict",
+    "InternetmonitorThrottlingException",
+    "InternetmonitorThrottlingExceptionDict",
+    "InternetmonitorThrottlingExceptionError",
+    "InternetmonitorThrottlingExceptionErrorDict",
+    "Interval",
+    "IntervalDict",
+    "InvalidFormatFault",
+    "InvalidFormatFaultDict",
+    "InvalidFormatFaultError",
+    "InvalidFormatFaultErrorDict",
+    "InvalidNextToken",
+    "InvalidNextTokenDict",
+    "InvalidNextTokenError",
+    "InvalidNextTokenErrorDict",
+    "InvalidOperationException",
+    "InvalidOperationExceptionDict",
+    "InvalidOperationExceptionError",
+    "InvalidOperationExceptionErrorDict",
+    "InvalidParameterCombinationException",
+    "InvalidParameterCombinationExceptionDict",
+    "InvalidParameterCombinationExceptionError",
+    "InvalidParameterCombinationExceptionErrorDict",
+    "InvalidParameterException",
+    "InvalidParameterExceptionDict",
+    "InvalidParameterExceptionError",
+    "InvalidParameterExceptionErrorDict",
+    "InvalidParameterValueException",
+    "InvalidParameterValueExceptionDict",
+    "InvalidParameterValueExceptionError",
+    "InvalidParameterValueExceptionErrorDict",
+    "InvalidPolicyRevisionIdException",
+    "InvalidPolicyRevisionIdExceptionDict",
+    "InvalidPolicyRevisionIdExceptionError",
+    "InvalidPolicyRevisionIdExceptionErrorDict",
+    "JavaScriptSourceMaps",
+    "JavaScriptSourceMapsDict",
+    "KmsAccessDeniedException",
+    "KmsAccessDeniedExceptionDict",
+    "KmsAccessDeniedExceptionError",
+    "KmsAccessDeniedExceptionErrorDict",
+    "LabelOptions",
+    "LabelOptionsDict",
+    "LimitExceededFault",
+    "LimitExceededFaultDict",
+    "LimitExceededFaultError",
+    "LimitExceededFaultErrorDict",
+    "LinkConfiguration",
+    "LinkConfigurationDict",
+    "ListAggregateLogGroupSummariesRequest",
+    "ListAggregateLogGroupSummariesRequestDict",
+    "ListAggregateLogGroupSummariesResponse",
+    "ListAggregateLogGroupSummariesResponseDict",
+    "ListAlarmMuteRulesInput",
+    "ListAlarmMuteRulesInputDict",
+    "ListAlarmMuteRulesOutput",
+    "ListAlarmMuteRulesOutputDict",
+    "ListAnomaliesRequest",
+    "ListAnomaliesRequestDict",
+    "ListAnomaliesResponse",
+    "ListAnomaliesResponseDict",
+    "ListAppMonitorsResponse",
+    "ListAppMonitorsResponseDict",
+    "ListApplicationsRequest",
+    "ListApplicationsRequestDict",
+    "ListApplicationsResponse",
+    "ListApplicationsResponseDict",
+    "ListAssociatedGroupsResponse",
+    "ListAssociatedGroupsResponseDict",
+    "ListAttachedLinksItem",
+    "ListAttachedLinksItemDict",
+    "ListAttachedLinksOutput",
+    "ListAttachedLinksOutputDict",
+    "ListAttachedLinksRequest",
+    "ListAttachedLinksRequestDict",
+    "ListAuditFindingsOutput",
+    "ListAuditFindingsOutputDict",
+    "ListComponentsRequest",
+    "ListComponentsRequestDict",
+    "ListComponentsResponse",
+    "ListComponentsResponseDict",
+    "ListConfigurationHistoryRequest",
+    "ListConfigurationHistoryRequestDict",
+    "ListConfigurationHistoryResponse",
+    "ListConfigurationHistoryResponseDict",
+    "ListDashboardsInput",
+    "ListDashboardsInputDict",
+    "ListDashboardsOutput",
+    "ListDashboardsOutputDict",
+    "ListEntityEventsOutput",
+    "ListEntityEventsOutputDict",
+    "ListGroupResourcesResponse",
+    "ListGroupResourcesResponseDict",
+    "ListGroupingAttributeDefinitionsOutput",
+    "ListGroupingAttributeDefinitionsOutputDict",
+    "ListGroupsResponse",
+    "ListGroupsResponseDict",
+    "ListHealthEventsOutput",
+    "ListHealthEventsOutputDict",
+    "ListInstrumentationConfigurationsRequest",
+    "ListInstrumentationConfigurationsRequestDict",
+    "ListIntegrationsRequest",
+    "ListIntegrationsRequestDict",
+    "ListIntegrationsResponse",
+    "ListIntegrationsResponseDict",
+    "ListInternetEventsOutput",
+    "ListInternetEventsOutputDict",
+    "ListLinksItem",
+    "ListLinksItemDict",
+    "ListLinksOutput",
+    "ListLinksOutputDict",
+    "ListLinksRequest",
+    "ListLinksRequestDict",
+    "ListLogAnomalyDetectorsRequest",
+    "ListLogAnomalyDetectorsRequestDict",
+    "ListLogAnomalyDetectorsResponse",
+    "ListLogAnomalyDetectorsResponseDict",
+    "ListLogGroupsForQueryRequest",
+    "ListLogGroupsForQueryRequestDict",
+    "ListLogGroupsForQueryResponse",
+    "ListLogGroupsForQueryResponseDict",
+    "ListLogGroupsRequest",
+    "ListLogGroupsRequestDict",
+    "ListLogGroupsResponse",
+    "ListLogGroupsResponseDict",
+    "ListLogPatternSetsRequest",
+    "ListLogPatternSetsRequestDict",
+    "ListLogPatternSetsResponse",
+    "ListLogPatternSetsResponseDict",
+    "ListLogPatternsRequest",
+    "ListLogPatternsRequestDict",
+    "ListLogPatternsResponse",
+    "ListLogPatternsResponseDict",
+    "ListManagedInsightRulesInput",
+    "ListManagedInsightRulesInputDict",
+    "ListManagedInsightRulesOutput",
+    "ListManagedInsightRulesOutputDict",
+    "ListMetricStreamsInput",
+    "ListMetricStreamsInputDict",
+    "ListMetricStreamsOutput",
+    "ListMetricStreamsOutputDict",
+    "ListMetricsInput",
+    "ListMetricsInputDict",
+    "ListMetricsOutput",
+    "ListMetricsOutputDict",
+    "ListMonitorsOutput",
+    "ListMonitorsOutputDict",
+    "ListProblemsRequest",
+    "ListProblemsRequestDict",
+    "ListProblemsResponse",
+    "ListProblemsResponseDict",
+    "ListRumMetricsDestinationsResponse",
+    "ListRumMetricsDestinationsResponseDict",
+    "ListScheduledQueriesRequest",
+    "ListScheduledQueriesRequestDict",
+    "ListScheduledQueriesResponse",
+    "ListScheduledQueriesResponseDict",
+    "ListServiceDependenciesOutput",
+    "ListServiceDependenciesOutputDict",
+    "ListServiceDependentsOutput",
+    "ListServiceDependentsOutputDict",
+    "ListServiceLevelObjectiveExclusionWindowsOutput",
+    "ListServiceLevelObjectiveExclusionWindowsOutputDict",
+    "ListServiceLevelObjectivesOutput",
+    "ListServiceLevelObjectivesOutputDict",
+    "ListServiceOperationsOutput",
+    "ListServiceOperationsOutputDict",
+    "ListServiceStatesOutput",
+    "ListServiceStatesOutputDict",
+    "ListServicesOutput",
+    "ListServicesOutputDict",
+    "ListSinksItem",
+    "ListSinksItemDict",
+    "ListSinksOutput",
+    "ListSinksOutputDict",
+    "ListSinksRequest",
+    "ListSinksRequestDict",
+    "ListSourcesForS3TableIntegrationRequest",
+    "ListSourcesForS3TableIntegrationRequestDict",
+    "ListSourcesForS3TableIntegrationResponse",
+    "ListSourcesForS3TableIntegrationResponseDict",
+    "ListSyslogConfigurationsRequest",
+    "ListSyslogConfigurationsRequestDict",
+    "ListSyslogConfigurationsResponse",
+    "ListSyslogConfigurationsResponseDict",
+    "ListTagsForResourceInput",
+    "ListTagsForResourceInputDict",
+    "ListTagsForResourceOutput",
+    "ListTagsForResourceOutputDict",
+    "ListTagsLogGroupRequest",
+    "ListTagsLogGroupRequestDict",
+    "ListTagsLogGroupResponse",
+    "ListTagsLogGroupResponseDict",
+    "ListToMap",
+    "ListToMapDict",
+    "ListWorkloadsRequest",
+    "ListWorkloadsRequestDict",
+    "ListWorkloadsResponse",
+    "ListWorkloadsResponseDict",
+    "LiveTailSessionLogEvent",
+    "LiveTailSessionLogEventDict",
+    "LiveTailSessionMetadata",
+    "LiveTailSessionMetadataDict",
+    "LiveTailSessionStart",
+    "LiveTailSessionStartDict",
+    "LiveTailSessionUpdate",
+    "LiveTailSessionUpdateDict",
+    "LocalHealthEventsConfig",
+    "LocalHealthEventsConfigDict",
+    "Location",
+    "LocationDict",
+    "LocationIdentifier",
+    "LocationIdentifierDict",
+    "LogAlarm",
+    "LogAlarmDict",
+    "LogEvent",
+    "LogEventDict",
+    "LogFieldType",
+    "LogFieldTypeDict",
+    "LogFieldsListItem",
+    "LogFieldsListItemDict",
+    "LogGroup",
+    "LogGroupConfiguration",
+    "LogGroupConfigurationDict",
+    "LogGroupDict",
+    "LogGroupField",
+    "LogGroupFieldDict",
+    "LogGroupImpact",
+    "LogGroupImpactDict",
+    "LogGroupSummary",
+    "LogGroupSummaryDict",
+    "LogPattern",
+    "LogPatternDict",
+    "LogStream",
+    "LogStreamDict",
+    "LogsAnomalyDetector",
+    "LogsAnomalyDetectorDict",
+    "LogsConflictException",
+    "LogsConflictExceptionDict",
+    "LogsConflictExceptionError",
+    "LogsConflictExceptionErrorDict",
+    "LogsEntity",
+    "LogsEntityDict",
+    "LogsResourceNotFoundException",
+    "LogsResourceNotFoundExceptionDict",
+    "LogsResourceNotFoundExceptionError",
+    "LogsResourceNotFoundExceptionErrorDict",
+    "LookupTable",
+    "LookupTableConfiguration",
+    "LookupTableConfigurationDict",
+    "LookupTableDict",
+    "LowerCaseString",
+    "LowerCaseStringDict",
+    "ManagedRule",
+    "ManagedRuleDescription",
+    "ManagedRuleDescriptionDict",
+    "ManagedRuleDict",
+    "ManagedRuleState",
+    "ManagedRuleStateDict",
+    "MessageData",
+    "MessageDataDict",
+    "Metric",
+    "MetricAlarm",
+    "MetricAlarmDict",
+    "MetricCharacteristics",
+    "MetricCharacteristicsDict",
+    "MetricConfiguration",
+    "MetricConfigurationDict",
+    "MetricDataQuery",
+    "MetricDataQueryDict",
+    "MetricDataResult",
+    "MetricDataResultDict",
+    "MetricDatum",
+    "MetricDatumDict",
+    "MetricDefinition",
+    "MetricDefinitionDict",
+    "MetricDefinitionRequest",
+    "MetricDefinitionRequestDict",
+    "MetricDestinationSummary",
+    "MetricDestinationSummaryDict",
+    "MetricDict",
+    "MetricFilter",
+    "MetricFilterDict",
+    "MetricFilterMatchRecord",
+    "MetricFilterMatchRecordDict",
+    "MetricGraph",
+    "MetricGraphDict",
+    "MetricMathAnomalyDetector",
+    "MetricMathAnomalyDetectorDict",
+    "MetricReference",
+    "MetricReferenceDict",
+    "MetricSource",
+    "MetricSourceDict",
+    "MetricStat",
+    "MetricStatDict",
+    "MetricStreamEntry",
+    "MetricStreamEntryDict",
+    "MetricStreamFilter",
+    "MetricStreamFilterDict",
+    "MetricStreamStatisticsConfiguration",
+    "MetricStreamStatisticsConfigurationDict",
+    "MetricStreamStatisticsMetric",
+    "MetricStreamStatisticsMetricDict",
+    "MetricTransformation",
+    "MetricTransformationDict",
+    "Monitor",
+    "MonitorDict",
+    "MonitoredRequestCountMetricDataQueries",
+    "MonitoredRequestCountMetricDataQueriesDict",
+    "MoveKeyEntry",
+    "MoveKeyEntryDict",
+    "MoveKeys",
+    "MoveKeysDict",
+    "MultiLocationConfig",
+    "MultiLocationConfigDict",
+    "MuteTargets",
+    "MuteTargetsDict",
+    "Network",
+    "NetworkDict",
+    "NetworkImpairment",
+    "NetworkImpairmentDict",
+    "Node",
+    "NodeDict",
+    "NotFoundException",
+    "NotFoundExceptionDict",
+    "NotFoundExceptionError",
+    "NotFoundExceptionErrorDict",
+    "OTelEnrichmentMetricSelector",
+    "OTelEnrichmentMetricSelectorDict",
+    "OamConflictException",
+    "OamConflictExceptionDict",
+    "OamConflictExceptionError",
+    "OamConflictExceptionErrorDict",
+    "OamInternalServiceFault",
+    "OamInternalServiceFaultDict",
+    "OamInternalServiceFaultError",
+    "OamInternalServiceFaultErrorDict",
+    "OamInvalidParameterException",
+    "OamInvalidParameterExceptionDict",
+    "OamInvalidParameterExceptionError",
+    "OamInvalidParameterExceptionErrorDict",
+    "OamResourceNotFoundException",
+    "OamResourceNotFoundExceptionDict",
+    "OamResourceNotFoundExceptionError",
+    "OamResourceNotFoundExceptionErrorDict",
+    "OamServiceQuotaExceededException",
+    "OamServiceQuotaExceededExceptionDict",
+    "OamServiceQuotaExceededExceptionError",
+    "OamServiceQuotaExceededExceptionErrorDict",
+    "Observation",
+    "ObservationDict",
+    "OpenSearchApplication",
+    "OpenSearchApplicationDict",
+    "OpenSearchCollection",
+    "OpenSearchCollectionDict",
+    "OpenSearchDataAccessPolicy",
+    "OpenSearchDataAccessPolicyDict",
+    "OpenSearchDataSource",
+    "OpenSearchDataSourceDict",
+    "OpenSearchEncryptionPolicy",
+    "OpenSearchEncryptionPolicyDict",
+    "OpenSearchIntegrationDetails",
+    "OpenSearchIntegrationDetailsDict",
+    "OpenSearchLifecyclePolicy",
+    "OpenSearchLifecyclePolicyDict",
+    "OpenSearchNetworkPolicy",
+    "OpenSearchNetworkPolicyDict",
+    "OpenSearchResourceConfig",
+    "OpenSearchResourceConfigDict",
+    "OpenSearchResourceStatus",
+    "OpenSearchResourceStatusDict",
+    "OpenSearchWorkspace",
+    "OpenSearchWorkspaceDict",
+    "OutputLogEvent",
+    "OutputLogEventDict",
+    "ParseCloudfront",
+    "ParseCloudfrontDict",
+    "ParseJson",
+    "ParseJsonDict",
+    "ParseKeyValue",
+    "ParseKeyValueDict",
+    "ParsePostgres",
+    "ParsePostgresDict",
+    "ParseRoute53",
+    "ParseRoute53Dict",
+    "ParseToOcsf",
+    "ParseToOcsfDict",
+    "ParseVpc",
+    "ParseVpcDict",
+    "ParseWaf",
+    "ParseWafDict",
+    "PartialFailure",
+    "PartialFailureDict",
+    "PatternToken",
+    "PatternTokenDict",
+    "PerformanceMeasurement",
+    "PerformanceMeasurementDict",
+    "Policy",
+    "PolicyDict",
+    "PolicyNotFoundException",
+    "PolicyNotFoundExceptionDict",
+    "PolicyNotFoundExceptionError",
+    "PolicyNotFoundExceptionErrorDict",
+    "Problem",
+    "ProblemDict",
+    "Processor",
+    "ProcessorDict",
+    "PutAccountPolicyRequest",
+    "PutAccountPolicyRequestDict",
+    "PutAccountPolicyResponse",
+    "PutAccountPolicyResponseDict",
+    "PutAlarmMuteRuleInput",
+    "PutAlarmMuteRuleInputDict",
+    "PutAnomalyDetectorInput",
+    "PutAnomalyDetectorInputDict",
+    "PutAnomalyDetectorOutput",
+    "PutAnomalyDetectorOutputDict",
+    "PutBearerTokenAuthenticationRequest",
+    "PutBearerTokenAuthenticationRequestDict",
+    "PutCompositeAlarmInput",
+    "PutCompositeAlarmInputDict",
+    "PutDashboardInput",
+    "PutDashboardInputDict",
+    "PutDashboardOutput",
+    "PutDashboardOutputDict",
+    "PutDataProtectionPolicyRequest",
+    "PutDataProtectionPolicyRequestDict",
+    "PutDataProtectionPolicyResponse",
+    "PutDataProtectionPolicyResponseDict",
+    "PutDeliveryDestinationPolicyRequest",
+    "PutDeliveryDestinationPolicyRequestDict",
+    "PutDeliveryDestinationPolicyResponse",
+    "PutDeliveryDestinationPolicyResponseDict",
+    "PutDeliveryDestinationRequest",
+    "PutDeliveryDestinationRequestDict",
+    "PutDeliveryDestinationResponse",
+    "PutDeliveryDestinationResponseDict",
+    "PutDeliverySourceRequest",
+    "PutDeliverySourceRequestDict",
+    "PutDeliverySourceResponse",
+    "PutDeliverySourceResponseDict",
+    "PutDestinationPolicyRequest",
+    "PutDestinationPolicyRequestDict",
+    "PutDestinationRequest",
+    "PutDestinationRequestDict",
+    "PutDestinationResponse",
+    "PutDestinationResponseDict",
+    "PutGroupingConfigurationOutput",
+    "PutGroupingConfigurationOutputDict",
+    "PutIndexPolicyRequest",
+    "PutIndexPolicyRequestDict",
+    "PutIndexPolicyResponse",
+    "PutIndexPolicyResponseDict",
+    "PutInsightRuleInput",
+    "PutInsightRuleInputDict",
+    "PutIntegrationRequest",
+    "PutIntegrationRequestDict",
+    "PutIntegrationResponse",
+    "PutIntegrationResponseDict",
+    "PutLogAlarmInput",
+    "PutLogAlarmInputDict",
+    "PutLogEventsRequest",
+    "PutLogEventsRequestDict",
+    "PutLogEventsResponse",
+    "PutLogEventsResponseDict",
+    "PutLogGroupDeletionProtectionRequest",
+    "PutLogGroupDeletionProtectionRequestDict",
+    "PutManagedInsightRulesInput",
+    "PutManagedInsightRulesInputDict",
+    "PutManagedInsightRulesOutput",
+    "PutManagedInsightRulesOutputDict",
+    "PutMetricAlarmInput",
+    "PutMetricAlarmInputDict",
+    "PutMetricDataInput",
+    "PutMetricDataInputDict",
+    "PutMetricFilterRequest",
+    "PutMetricFilterRequestDict",
+    "PutMetricStreamInput",
+    "PutMetricStreamInputDict",
+    "PutMetricStreamOutput",
+    "PutMetricStreamOutputDict",
+    "PutQueryDefinitionRequest",
+    "PutQueryDefinitionRequestDict",
+    "PutQueryDefinitionResponse",
+    "PutQueryDefinitionResponseDict",
+    "PutResourcePolicyRequest",
+    "PutResourcePolicyRequestDict",
+    "PutResourcePolicyResponse",
+    "PutResourcePolicyResponseDict",
+    "PutRetentionPolicyRequest",
+    "PutRetentionPolicyRequestDict",
+    "PutSinkPolicyOutput",
+    "PutSinkPolicyOutputDict",
+    "PutSinkPolicyRequest",
+    "PutSinkPolicyRequestDict",
+    "PutStorageTierPolicyRequest",
+    "PutStorageTierPolicyRequestDict",
+    "PutStorageTierPolicyResponse",
+    "PutStorageTierPolicyResponseDict",
+    "PutSubscriptionFilterRequest",
+    "PutSubscriptionFilterRequestDict",
+    "PutSyslogConfigurationRequest",
+    "PutSyslogConfigurationRequestDict",
+    "PutTransformerRequest",
+    "PutTransformerRequestDict",
+    "QueryDefinition",
+    "QueryDefinitionDict",
+    "QueryField",
+    "QueryFieldDict",
+    "QueryFilter",
+    "QueryFilterDict",
+    "QueryInfo",
+    "QueryInfoDict",
+    "QueryParameter",
+    "QueryParameterDict",
+    "QueryStatistics",
+    "QueryStatisticsDict",
+    "Range",
+    "RangeDict",
+    "RecordField",
+    "RecordFieldDict",
+    "RecurrenceRule",
+    "RecurrenceRuleDict",
+    "RejectedEntityInfo",
+    "RejectedEntityInfoDict",
+    "RejectedLogEventsInfo",
+    "RejectedLogEventsInfoDict",
+    "RelatedObservations",
+    "RelatedObservationsDict",
+    "RemoveWorkloadRequest",
+    "RemoveWorkloadRequestDict",
+    "RenameKeyEntry",
+    "RenameKeyEntryDict",
+    "RenameKeys",
+    "RenameKeysDict",
+    "Replica",
+    "ReplicaDict",
+    "ReplicationStatus",
+    "ReplicationStatusDict",
+    "ReportInstrumentationConfigurationStatusRequest",
+    "ReportInstrumentationConfigurationStatusRequestDict",
+    "ReportInstrumentationConfigurationStatusResponse",
+    "ReportInstrumentationConfigurationStatusResponseDict",
+    "RequestBasedServiceLevelIndicator",
+    "RequestBasedServiceLevelIndicatorConfig",
+    "RequestBasedServiceLevelIndicatorConfigDict",
+    "RequestBasedServiceLevelIndicatorDict",
+    "RequestBasedServiceLevelIndicatorMetric",
+    "RequestBasedServiceLevelIndicatorMetricConfig",
+    "RequestBasedServiceLevelIndicatorMetricConfigDict",
+    "RequestBasedServiceLevelIndicatorMetricDict",
+    "RequestEntityTooLargeException",
+    "RequestEntityTooLargeExceptionDict",
+    "RequestEntityTooLargeExceptionError",
+    "RequestEntityTooLargeExceptionErrorDict",
+    "ResourceConfig",
+    "ResourceConfigDict",
+    "ResourceConflict",
+    "ResourceConflictDict",
+    "ResourceConflictError",
+    "ResourceConflictErrorDict",
+    "ResourceGroupsRequest",
+    "ResourceGroupsRequestDict",
+    "ResourceInUseException",
+    "ResourceInUseExceptionDict",
+    "ResourceInUseExceptionError",
+    "ResourceInUseExceptionErrorDict",
+    "ResourceMetricSelection",
+    "ResourceMetricSelectionDict",
+    "ResourceMetricsConfiguration",
+    "ResourceMetricsConfigurationDict",
+    "ResourceNotFound",
+    "ResourceNotFoundDict",
+    "ResourceNotFoundError",
+    "ResourceNotFoundErrorDict",
+    "ResourceNotFoundException",
+    "ResourceNotFoundExceptionDict",
+    "ResourceNotFoundExceptionError",
+    "ResourceNotFoundExceptionErrorDict",
+    "ResourcePolicy",
+    "ResourcePolicyDict",
+    "ResultField",
+    "ResultFieldDict",
+    "RetryConfigInput",
+    "RetryConfigInputDict",
+    "RetryConfigOutput",
+    "RetryConfigOutputDict",
+    "RollingInterval",
+    "RollingIntervalAmazonCloudWatchSloApi",
+    "RollingIntervalAmazonCloudWatchSloApiDict",
+    "RollingIntervalDict",
+    "RoundTripTime",
+    "RoundTripTimeDict",
+    "Rule",
+    "RuleDict",
+    "RumAccessDeniedException",
+    "RumAccessDeniedExceptionDict",
+    "RumAccessDeniedExceptionError",
+    "RumAccessDeniedExceptionErrorDict",
+    "RumConflictException",
+    "RumConflictExceptionDict",
+    "RumConflictExceptionError",
+    "RumConflictExceptionErrorDict",
+    "RumEvent",
+    "RumEventDict",
+    "RumInternalServerException",
+    "RumInternalServerExceptionDict",
+    "RumInternalServerExceptionError",
+    "RumInternalServerExceptionErrorDict",
+    "RumPutResourcePolicyResponse",
+    "RumPutResourcePolicyResponseDict",
+    "RumResourceNotFoundException",
+    "RumResourceNotFoundExceptionDict",
+    "RumResourceNotFoundExceptionError",
+    "RumResourceNotFoundExceptionErrorDict",
+    "RumServiceQuotaExceededException",
+    "RumServiceQuotaExceededExceptionDict",
+    "RumServiceQuotaExceededExceptionError",
+    "RumServiceQuotaExceededExceptionErrorDict",
+    "RumValidationException",
+    "RumValidationExceptionDict",
+    "RumValidationExceptionError",
+    "RumValidationExceptionErrorDict",
+    "RummetricsMetricsRequest",
+    "RummetricsMetricsRequestDict",
+    "RummetricsMetricsRequestUpdateRumMetricDefinition",
+    "RummetricsMetricsRequestUpdateRumMetricDefinitionDict",
+    "RummetricsMetricsdestinationRequest",
+    "RummetricsMetricsdestinationRequestDict",
+    "RuntimeVersion",
+    "RuntimeVersionDict",
+    "RuntimeVersionsRequest",
+    "RuntimeVersionsRequestDict",
+    "S3Config",
+    "S3ConfigDict",
+    "S3Configuration",
+    "S3ConfigurationDict",
+    "S3DeliveryConfiguration",
+    "S3DeliveryConfigurationDict",
+    "S3EncryptionConfig",
+    "S3EncryptionConfigDict",
+    "S3TableIntegrationSource",
+    "S3TableIntegrationSourceDict",
+    "S3TablesIntegration",
+    "S3TablesIntegrationDict",
+    "Schedule",
+    "ScheduleConfiguration",
+    "ScheduleConfigurationDict",
+    "ScheduleDict",
+    "ScheduledQueryConfiguration",
+    "ScheduledQueryConfigurationDict",
+    "ScheduledQueryDestination",
+    "ScheduledQueryDestinationDict",
+    "ScheduledQuerySummary",
+    "ScheduledQuerySummaryDict",
+    "SearchedLogStream",
+    "SearchedLogStreamDict",
+    "SelectionConfig",
+    "SelectionConfigDict",
+    "Service",
+    "ServiceDependenciesRequest",
+    "ServiceDependenciesRequestDict",
+    "ServiceDependency",
+    "ServiceDependencyDict",
+    "ServiceDependent",
+    "ServiceDependentDict",
+    "ServiceDependentsRequest",
+    "ServiceDependentsRequestDict",
+    "ServiceDict",
+    "ServiceEntity",
+    "ServiceEntityDict",
+    "ServiceGroup",
+    "ServiceGroupDict",
+    "ServiceLevelIndicator",
+    "ServiceLevelIndicatorConfig",
+    "ServiceLevelIndicatorConfigDict",
+    "ServiceLevelIndicatorDict",
+    "ServiceLevelIndicatorMetric",
+    "ServiceLevelIndicatorMetricConfig",
+    "ServiceLevelIndicatorMetricConfigDict",
+    "ServiceLevelIndicatorMetricDict",
+    "ServiceLevelObjective",
+    "ServiceLevelObjectiveBudgetReport",
+    "ServiceLevelObjectiveBudgetReportDict",
+    "ServiceLevelObjectiveBudgetReportError",
+    "ServiceLevelObjectiveBudgetReportErrorDict",
+    "ServiceLevelObjectiveDict",
+    "ServiceLevelObjectiveEntity",
+    "ServiceLevelObjectiveEntityDict",
+    "ServiceLevelObjectiveSummary",
+    "ServiceLevelObjectiveSummaryDict",
+    "ServiceOperation",
+    "ServiceOperationDict",
+    "ServiceOperationEntity",
+    "ServiceOperationEntityDict",
+    "ServiceOperationsRequest",
+    "ServiceOperationsRequestDict",
+    "ServiceQuotaExceededException",
+    "ServiceQuotaExceededExceptionDict",
+    "ServiceQuotaExceededExceptionError",
+    "ServiceQuotaExceededExceptionErrorDict",
+    "ServiceRequest",
+    "ServiceRequestDict",
+    "ServiceState",
+    "ServiceStateDict",
+    "ServiceStatesRequest",
+    "ServiceStatesRequestDict",
+    "ServiceSummary",
+    "ServiceSummaryDict",
+    "ServiceUnavailableException",
+    "ServiceUnavailableExceptionDict",
+    "ServiceUnavailableExceptionError",
+    "ServiceUnavailableExceptionErrorDict",
+    "SessionStreamingException",
+    "SessionStreamingExceptionDict",
+    "SessionTimeoutException",
+    "SessionTimeoutExceptionDict",
+    "SetAlarmStateInput",
+    "SetAlarmStateInputDict",
+    "SingleMetricAnomalyDetector",
+    "SingleMetricAnomalyDetectorDict",
+    "SloRequest",
+    "SloRequestDict",
+    "SloRequestUpdateServiceLevelObjective",
+    "SloRequestUpdateServiceLevelObjectiveDict",
+    "SlosRequest",
+    "SlosRequestDict",
+    "SplitString",
+    "SplitStringDict",
+    "SplitStringEntry",
+    "SplitStringEntryDict",
+    "StartCanaryDryRunResponse",
+    "StartCanaryDryRunResponseDict",
+    "StartLiveTailRequest",
+    "StartLiveTailRequestDict",
+    "StartLiveTailResponse",
+    "StartLiveTailResponseDict",
+    "StartLiveTailResponseStream",
+    "StartLiveTailResponseStreamDict",
+    "StartMetricStreamsInput",
+    "StartMetricStreamsInputDict",
+    "StartOTelEnrichmentInput",
+    "StartOTelEnrichmentInputDict",
+    "StartOTelEnrichmentOutput",
+    "StartOTelEnrichmentOutputDict",
+    "StartQueryOutput",
+    "StartQueryOutputDict",
+    "StartQueryRequest",
+    "StartQueryRequestDict",
+    "StartQueryResponse",
+    "StartQueryResponseDict",
+    "StatisticSet",
+    "StatisticSetDict",
+    "StopMetricStreamsInput",
+    "StopMetricStreamsInputDict",
+    "StopQueryRequest",
+    "StopQueryRequestDict",
+    "StopQueryResponse",
+    "StopQueryResponseDict",
+    "SubscriptionFilter",
+    "SubscriptionFilterDict",
+    "SubstituteString",
+    "SubstituteStringDict",
+    "SubstituteStringEntry",
+    "SubstituteStringEntryDict",
+    "SuppressionPeriod",
+    "SuppressionPeriodDict",
+    "SyntheticsAccessDeniedException",
+    "SyntheticsAccessDeniedExceptionDict",
+    "SyntheticsAccessDeniedExceptionError",
+    "SyntheticsAccessDeniedExceptionErrorDict",
+    "SyntheticsInternalServerException",
+    "SyntheticsInternalServerExceptionDict",
+    "SyntheticsInternalServerExceptionError",
+    "SyntheticsInternalServerExceptionErrorDict",
+    "SyntheticsListTagsForResourceResponse",
+    "SyntheticsListTagsForResourceResponseDict",
+    "SyntheticsResourceNotFoundException",
+    "SyntheticsResourceNotFoundExceptionDict",
+    "SyntheticsResourceNotFoundExceptionError",
+    "SyntheticsResourceNotFoundExceptionErrorDict",
+    "SyntheticsServiceQuotaExceededException",
+    "SyntheticsServiceQuotaExceededExceptionDict",
+    "SyntheticsServiceQuotaExceededExceptionError",
+    "SyntheticsServiceQuotaExceededExceptionErrorDict",
+    "SyntheticsValidationException",
+    "SyntheticsValidationExceptionDict",
+    "SyntheticsValidationExceptionError",
+    "SyntheticsValidationExceptionErrorDict",
+    "SyslogConfiguration",
+    "SyslogConfigurationDict",
+    "TagFilter",
+    "TagFilterDict",
+    "TagLogGroupRequest",
+    "TagLogGroupRequestDict",
+    "TagModel",
+    "TagModelDict",
+    "TagResourceInput",
+    "TagResourceInputDict",
+    "TagResourceRequest",
+    "TagResourceRequestDict",
+    "TagsRequest",
+    "TagsRequestDict",
+    "TestMetricFilterRequest",
+    "TestMetricFilterRequestDict",
+    "TestMetricFilterResponse",
+    "TestMetricFilterResponseDict",
+    "TestTransformerRequest",
+    "TestTransformerRequestDict",
+    "TestTransformerResponse",
+    "TestTransformerResponseDict",
+    "ThrottlingException",
+    "ThrottlingExceptionDict",
+    "ThrottlingExceptionError",
+    "ThrottlingExceptionErrorDict",
+    "TimeRange",
+    "TimeRangeDict",
+    "TooManyRequestsException",
+    "TooManyRequestsExceptionDict",
+    "TooManyRequestsExceptionError",
+    "TooManyRequestsExceptionErrorDict",
+    "TooManyTagsException",
+    "TooManyTagsExceptionDict",
+    "TooManyTagsExceptionError",
+    "TooManyTagsExceptionErrorDict",
+    "TransformedLogRecord",
+    "TransformedLogRecordDict",
+    "TriggerHistoryRecord",
+    "TriggerHistoryRecordDict",
+    "TrimString",
+    "TrimStringDict",
+    "TypeConverter",
+    "TypeConverterDict",
+    "TypeConverterEntry",
+    "TypeConverterEntryDict",
+    "UnprocessedStatusEvent",
+    "UnprocessedStatusEventDict",
+    "UntagLogGroupRequest",
+    "UntagLogGroupRequestDict",
+    "UntagResourceInput",
+    "UntagResourceInputDict",
+    "UntagResourceRequest",
+    "UntagResourceRequestDict",
+    "UpdateAnomalyRequest",
+    "UpdateAnomalyRequestDict",
+    "UpdateApplicationRequest",
+    "UpdateApplicationRequestDict",
+    "UpdateApplicationResponse",
+    "UpdateApplicationResponseDict",
+    "UpdateComponentConfigurationRequest",
+    "UpdateComponentConfigurationRequestDict",
+    "UpdateComponentRequest",
+    "UpdateComponentRequestDict",
+    "UpdateDeliveryConfigurationRequest",
+    "UpdateDeliveryConfigurationRequestDict",
+    "UpdateLinkOutput",
+    "UpdateLinkOutputDict",
+    "UpdateLinkRequest",
+    "UpdateLinkRequestDict",
+    "UpdateLogAnomalyDetectorRequest",
+    "UpdateLogAnomalyDetectorRequestDict",
+    "UpdateLogPatternRequest",
+    "UpdateLogPatternRequestDict",
+    "UpdateLogPatternResponse",
+    "UpdateLogPatternResponseDict",
+    "UpdateLookupTableRequest",
+    "UpdateLookupTableRequestDict",
+    "UpdateLookupTableResponse",
+    "UpdateLookupTableResponseDict",
+    "UpdateMonitorOutput",
+    "UpdateMonitorOutputDict",
+    "UpdateOTelEnrichmentInput",
+    "UpdateOTelEnrichmentInputDict",
+    "UpdateOTelEnrichmentOutput",
+    "UpdateOTelEnrichmentOutputDict",
+    "UpdateProblemRequest",
+    "UpdateProblemRequestDict",
+    "UpdateResourceMetricsConfigurationInput",
+    "UpdateResourceMetricsConfigurationInputDict",
+    "UpdateResourceMetricsConfigurationOutput",
+    "UpdateResourceMetricsConfigurationOutputDict",
+    "UpdateScheduledQueryRequest",
+    "UpdateScheduledQueryRequestDict",
+    "UpdateScheduledQueryResponse",
+    "UpdateScheduledQueryResponseDict",
+    "UpdateServiceLevelObjectiveOutput",
+    "UpdateServiceLevelObjectiveOutputDict",
+    "UpdateWorkloadRequest",
+    "UpdateWorkloadRequestDict",
+    "UpdateWorkloadResponse",
+    "UpdateWorkloadResponseDict",
+    "UpperCaseString",
+    "UpperCaseStringDict",
+    "UserDetails",
+    "UserDetailsDict",
+    "V20210603MonitorsQueriesRequest",
+    "V20210603MonitorsQueriesRequestDict",
+    "V20210603MonitorsRequest",
+    "V20210603MonitorsRequestDict",
+    "V20210603MonitorsRequestUpdateMonitor",
+    "V20210603MonitorsRequestUpdateMonitorDict",
+    "ValidationException",
+    "ValidationExceptionDict",
+    "ValidationExceptionError",
+    "ValidationExceptionErrorDict",
+    "VisualReferenceInput",
+    "VisualReferenceInputDict",
+    "VisualReferenceOutput",
+    "VisualReferenceOutputDict",
+    "VpcConfigInput",
+    "VpcConfigInputDict",
+    "VpcConfigOutput",
+    "VpcConfigOutputDict",
+    "WallClockWindow",
+    "WallClockWindowDict",
+    "WarmUpConfiguration",
+    "WarmUpConfigurationDict",
+    "Window",
+    "WindowDict",
+    "Workload",
+    "WorkloadConfiguration",
+    "WorkloadConfigurationDict",
+    "WorkloadDict",
+]
+
+GetLogFieldsResponse.model_rebuild()
+LogFieldType.model_rebuild()
+LogFieldsListItem.model_rebuild()

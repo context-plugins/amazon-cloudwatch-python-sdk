@@ -1,0 +1,23 @@
+from __future__ import annotations
+
+from pydantic import Field
+from typing_extensions import NotRequired, TypedDict
+
+from ..core import UNSET, Optional, SdkBaseModel
+
+
+class ListSinksItem(SdkBaseModel):
+    arn: Optional[str] = Field(default=UNSET, alias="Arn")
+    """The ARN of the sink."""
+
+    id: Optional[str] = Field(default=UNSET, alias="Id")
+    """The random ID string that Amazon Web Services generated as part of the sink ARN."""
+
+    name: Optional[str] = Field(default=UNSET, alias="Name")
+    """The name of the sink."""
+
+
+class ListSinksItemDict(TypedDict):
+    arn: NotRequired[str]
+    id: NotRequired[str]
+    name: NotRequired[str]

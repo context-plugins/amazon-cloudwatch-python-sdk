@@ -1,0 +1,25 @@
+from __future__ import annotations
+
+from pydantic import Field
+from typing_extensions import TypedDict
+
+from ..core import SdkBaseModel
+
+
+class PutIndexPolicyRequest(SdkBaseModel):
+    log_group_identifier: str = Field(alias="logGroupIdentifier")
+    """Specify either the log group name or log group ARN to apply this field index policy to. If you specify an ARN,
+    use the format arn:aws:logs:region:account-id:log-group:log_group_name Don't include an * at the end."""
+
+    policy_document: str = Field(alias="policyDocument")
+    """The index policy document, in JSON format. The following is an example of an index policy document that creates
+    indexes with different types. "policyDocument": "{"Fields": [ "TransactionId" ], "FieldsV2": {"RequestId": {"type":
+    "FIELD_INDEX"}, "APIName": {"type": "FACET"}, "StatusCode": {"type": "FACET"}}}" You can use FieldsV2 to specify the
+    type for each field. Supported types are FIELD_INDEX and FACET. Field names within Fields and FieldsV2 must be
+    mutually exclusive. The policy document must include at least one field index. For more information about the fields
+    that can be included and ot"""
+
+
+class PutIndexPolicyRequestDict(TypedDict):
+    log_group_identifier: str
+    policy_document: str
